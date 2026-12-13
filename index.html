@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Cardoso</title>
+<meta name="claude:search" content="Portfólio pessoal moderno de um Product Owner, em página única com grid em blocos, foto de perfil e imagens reais das telas de cada projeto. Mostra apresentação, competências por área, produtos filtráveis por cliente, trajetória completa, formação acadêmica, dezenas de cursos filtráveis por categoria, recomendações em carrossel e contato. Fundo claro com cartões, faixa escura e destaque em azul cobalto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f4f1,#0b0b0d);--card:light-dark(#ffffff,#16161a);--ink:light-dark(#0f0f12,#f2f2f0);--mute:light-dark(#5c5f66,#a0a3ab);
+--line:light-dark(#e4e4df,#26262c);--acc:#3b5bfd;--acc2:light-dark(#e8ecff,#1b2150);--dark:#0f0f12;--on:#f4f4f1;--hot:#ff5b36}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 12px}
+.w{max-width:1200px;margin:0 auto;padding-inline:max(4vw,16px)}
+section{padding-block:clamp(56px,8vw,112px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.head p{color:var(--mute);max-width:46ch;margin:0}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--acc);margin-bottom:14px}
+.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+
+/* nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:10;width:min(860px,calc(100% - 24px));
+display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:light-dark(rgba(255,255,255,.8),rgba(22,22,26,.8));
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.08)}
+nav .logo img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+nav .logo{overflow:hidden;width:40px;height:40px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;font:800 15px "Plus Jakarta Sans",sans-serif;text-decoration:none;flex:none}
+:root[data-theme=dark] nav .logo{background:var(--acc)}
+nav .links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav .links a{flex:none;text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 14px;border-radius:999px;color:var(--mute)}
+nav .links a:hover{color:var(--ink);background:var(--bg)}
+nav .cta{flex:none;text-decoration:none;background:var(--acc);color:#fff;font-weight:600;font-size:14.5px;padding:10px 18px;border-radius:999px}
+@media(max-width:640px){nav .cta{display:none}}
+
+/* hero bento */
+.hero{padding-top:100px;padding-bottom:40px}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.b{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,2.6vw,32px);position:relative;overflow:hidden}
+.b-main{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:end;min-height:400px}
+.b-main .hl{display:flex;flex-direction:column;justify-content:space-between;gap:40px;height:100%}
+.b-main h1{font-size:clamp(58px,10.4vw,156px);font-weight:800;letter-spacing:-.05em;line-height:.88}
+.b-main .role{margin:0;font:700 13px/1.4 "Plus Jakarta Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
+.b-main .hr{display:flex;flex-direction:column;gap:22px;padding-bottom:6px}
+.b-main .hr .lead{margin:0}
+@media(max-width:860px){.b-main{grid-template-columns:1fr;gap:26px;min-height:0}.b-main .hl{gap:28px}}
+.b-main h1 span{color:var(--mute)}
+.b-main .lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:52ch;margin:18px 0 0}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line);width:fit-content}
+.status i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15.5px;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn,.card{transition:transform .25s ease,border-color .25s}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.b-phone{grid-column:span 4;grid-row:span 2;background:var(--acc);border:0;display:grid;place-items:end center;min-height:440px;padding:70px 20px 0}
+.b-phone .lbl{position:absolute;top:22px;left:24px;right:24px;color:#fff;font:700 15px "Plus Jakarta Sans",sans-serif;display:flex;justify-content:space-between;gap:10px}
+.b-phone .lbl small{font:500 13px Inter,sans-serif;opacity:.85}
+.b-stat{grid-column:span 3}
+.b-stat strong{display:block;font:800 clamp(40px,4.4vw,56px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin-bottom:6px}
+.b-stat span{color:var(--mute);font-size:15px}
+.b-stat.dark{background:var(--dark);color:var(--on);border-color:var(--dark)}
+.b-stat.dark span{color:#a0a3ab}
+.b-where{grid-column:span 3;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.b-where b{font:700 22px/1.15 "Plus Jakarta Sans",sans-serif}
+.b-where span{color:var(--mute);font-size:15px}
+@media(max-width:980px){.b-main{grid-column:span 12;min-height:0}.b-phone{grid-column:span 12;min-height:400px}.b-stat,.b-where{grid-column:span 6}}
+
+/* phone mockup */
+.phone .shot{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:26px 26px 0 0;display:block;background:#fff}
+.phone{width:min(260px,80%);aspect-ratio:9/16;background:#0f0f12;border-radius:34px 34px 0 0;padding:10px 10px 0;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.scr{background:#fff;color:#0f0f12;height:100%;border-radius:26px 26px 0 0;padding:16px 14px;display:flex;flex-direction:column;gap:9px;overflow:hidden;font-size:12px;line-height:1.3}
+.scr .bar{display:flex;justify-content:space-between;font-weight:600;font-size:11px;color:#5c5f66}
+.scr .hi{font:800 18px "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
+.scr .tile{border-radius:14px;padding:10px;background:#f4f4f1;display:flex;align-items:center;gap:10px;font-weight:600}
+.scr .tile i{width:28px;height:28px;border-radius:9px;background:var(--acc);flex:none}
+.scr .t2 i{background:var(--hot)}.scr .t3 i{background:#22c55e}
+.scr .tile em{font-style:normal;display:block;font-weight:400;color:#5c5f66;font-size:11px}
+.scr .cardv{background:#0f0f12;color:#fff;border-radius:16px;padding:14px}
+.scr .cardv b{display:block;font:800 16px/1.2 "Plus Jakarta Sans",sans-serif;margin-top:4px}
+
+/* marquee */
+.marq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--card)}
+.marq .row{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marq span{font:700 clamp(20px,2.4vw,28px) "Plus Jakarta Sans",sans-serif;color:var(--mute);white-space:nowrap;letter-spacing:-.02em;display:flex;align-items:center;gap:48px;padding-right:48px}
+.marq span::after{content:"";width:10px;height:10px;background:var(--acc);border-radius:3px;transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about .txt p,#sobre .txt p{font-size:18px;color:var(--mute);max-width:72ch}
+#sobre .txt p.big{max-width:56ch;font:600 clamp(22px,2.4vw,28px)/1.3 "Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.015em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:10px 16px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:500;font-size:15px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;align-items:start}.sg{margin:0}.sg h4{margin:0 0 8px;font:700 14px Inter,sans-serif;color:var(--acc)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,34px)}
+.panel h3{margin-bottom:16px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* products */
+.prod{background:var(--dark);color:var(--on)}
+.prod .head p{color:#a0a3ab}
+.prod .kick{color:#8fa2ff}.prod .kick::before{background:#8fa2ff}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #2c2c33;background:transparent;color:#c9cbd1;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--on);color:var(--dark);border-color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.card{background:#17171b;border:1px solid #26262c;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);border-color:#3a3a44}
+.vis img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s ease}
+.card:hover .vis img{transform:scale(1.04)}
+.combo{all:unset;box-sizing:border-box;cursor:zoom-in;position:absolute;inset:0;padding:24px 22px 0}
+.combo .br{display:block;height:100%;background:#e9e9e4;border-radius:12px 12px 0 0;padding-top:22px;position:relative;overflow:hidden;box-shadow:0 -8px 30px rgba(0,0,0,.4);transition:transform .35s ease}
+.combo .br i{position:absolute;top:8px;left:10px;width:30px;height:7px;background:radial-gradient(circle at 3px 50%,#ff5f57 3px,transparent 3.5px),radial-gradient(circle at 14px 50%,#febc2e 3px,transparent 3.5px),radial-gradient(circle at 25px 50%,#28c840 3px,transparent 3.5px)}
+.combo .br img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;background:#fff}
+.combo .mini{position:absolute;right:16px;bottom:0;width:min(28%,110px);z-index:2;aspect-ratio:9/19;object-fit:cover;object-position:top;border:4px solid #0f0f12;border-bottom:0;border-radius:16px 16px 0 0;background:#fff;box-shadow:-6px -6px 24px rgba(0,0,0,.45)}
+.card:hover .combo .br{transform:translateY(-4px)}
+.combo:focus-visible{outline:3px solid #8fa2ff;outline-offset:-3px}
+.fan{all:unset;box-sizing:border-box;cursor:zoom-in;position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;gap:0;padding:22px 16px 0}
+.fan .sc{width:min(36%,150px);aspect-ratio:9/19;object-fit:cover;object-position:top;border:5px solid #0f0f12;border-bottom:0;border-radius:20px 20px 0 0;background:#fff;box-shadow:0 -8px 30px rgba(0,0,0,.4);transition:transform .35s ease}
+.fan.n3 .sc:nth-child(1){transform:translate(18%,22px) rotate(-6deg);z-index:1}
+.fan.n3 .sc:nth-child(2){z-index:2;width:min(40%,168px)}
+.fan.n3 .sc:nth-child(3){transform:translate(-18%,22px) rotate(6deg);z-index:1}
+.fan.n2 .sc:nth-child(1){transform:translate(8%,14px) rotate(-4deg)}
+.fan.n2 .sc:nth-child(2){transform:translate(-8%,0) rotate(3deg);z-index:2}
+.fan.n1 .sc{width:min(46%,190px)}
+.card:hover .fan .sc{transform:translateY(-6px)}
+.card:hover .fan.n3 .sc:nth-child(1){transform:translate(12%,14px) rotate(-9deg)}
+.card:hover .fan.n3 .sc:nth-child(3){transform:translate(-12%,14px) rotate(9deg)}
+.fan.photos{padding:16px;gap:10px;align-items:stretch}
+.fan.photos .ph{flex:1;min-width:0;height:100%;object-fit:cover;border-radius:14px}
+.zoom{position:absolute;top:12px;right:12px;z-index:5;background:rgba(15,15,18,.75);color:#fff;font:600 13px Inter,sans-serif;padding:6px 12px;border-radius:999px}
+.fan:focus-visible{outline:3px solid #8fa2ff;outline-offset:-3px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,8,10,.94);display:none;flex-direction:column;padding:16px max(16px,4vw)}
+.lb.on{display:flex}
+.lb header{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;padding-bottom:12px}
+.lb header b{font:700 18px "Plus Jakarta Sans",sans-serif}
+.lb button{width:48px;height:48px;border-radius:50%;border:1px solid #3a3a44;background:#17171b;color:#fff;font-size:20px;cursor:pointer;flex:none}
+.lb .track{flex:1;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-height:0}
+.lb .track::-webkit-scrollbar{display:none}
+.lb .track div{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;min-height:0}
+.lb .track img{background:#fff;max-width:100%;max-height:100%;object-fit:contain;border-radius:14px}
+.lb footer{display:flex;justify-content:center;align-items:center;gap:14px;color:#c9cbd1;padding-top:12px;font-size:14px}
+.vis{height:300px;position:relative;overflow:hidden;display:grid;place-items:end center}
+.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .meta{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:#a0a3ab;flex-wrap:wrap}
+.card .meta b{color:#8fa2ff;font-weight:600}
+.card p{color:#b9bbc2;font-size:15.5px;margin:0}
+.card.feat{grid-column:span 2}
+.card.feat .vis{height:340px}
+@media(max-width:720px){.card.feat{grid-column:auto}}
+/* mini mockups */
+.mp{width:120px;height:165px;background:#0f0f12;border-radius:20px 20px 0 0;padding:6px 6px 0;box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+.mp div,.mb div{background:#fff;height:100%;border-radius:15px 15px 0 0;padding:10px 8px;display:flex;flex-direction:column;gap:6px}
+.mp i,.mb i{display:block;height:8px;border-radius:4px;background:#e4e4df}
+.mp i:first-child,.mb i:first-child{width:55%;height:10px;background:#0f0f12}
+.mp i.k,.mb i.k{height:34px;border-radius:8px;background:var(--c)}
+.mb{width:min(78%,340px);height:160px;background:#e9e9e4;border-radius:12px 12px 0 0;padding:22px 6px 0;position:relative;box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+.mb::before{content:"";position:absolute;top:8px;left:10px;width:30px;height:7px;background:radial-gradient(circle at 3px 50%,#ff5f57 3px,transparent 3.5px),radial-gradient(circle at 14px 50%,#febc2e 3px,transparent 3.5px),radial-gradient(circle at 25px 50%,#28c840 3px,transparent 3.5px)}
+.mb div{border-radius:6px 6px 0 0;flex-direction:row;flex-wrap:wrap;align-content:flex-start}
+.mb i{flex:1 1 40%}.mb i:first-child{flex:0 0 40%}.mb i.k{flex:1 1 100%;height:46px}
+.kiosk{width:96px;height:175px;background:#0f0f12;border-radius:14px 14px 0 0;padding:8px;display:flex;flex-direction:column;gap:6px;box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+.kiosk div{background:#fff;border-radius:6px;height:100px;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.kiosk div i{border-radius:4px;background:var(--c)}
+.kiosk span{display:block;height:8px;width:50%;margin:4px auto 0;border-radius:4px;background:#3a3a44}
+
+/* journey */
+.rows{border-top:1px solid var(--line)}
+.r{display:grid;grid-template-columns:180px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+.r .when{font-weight:600;color:var(--acc)}
+.r .org{color:var(--mute);margin-top:4px}
+.r p{color:var(--mute);margin:0}
+@media(max-width:760px){.r{grid-template-columns:1fr;gap:6px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px;margin-top:28px}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border:0}
+.list small{color:var(--mute);font-size:14px;text-align:end;flex:none;max-width:42%}
+.list b{font-weight:600;display:block}
+.list em{font-style:normal;color:var(--mute);font-size:14.5px}
+
+/* courses */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.cats .panel h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.cats .panel h3 small{font:600 14px Inter,sans-serif;color:var(--acc);flex:none}
+.acad{margin-bottom:28px}
+.cmore{display:flex;justify-content:center;margin-top:20px}
+.ctabs button{border-color:var(--line);color:var(--mute)}
+.ctabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.clist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.clist li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.clist b{font-weight:600;line-height:1.35}
+.clist span{color:var(--mute);font-size:14px}
+.clist em{font-style:normal;color:var(--acc);font-size:13px;font-weight:600}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tabs button{display:inline-flex;align-items:center;gap:8px}
+.ttl{display:flex;align-items:center;gap:12px}
+.badge{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 22%,transparent);color:color-mix(in srgb,var(--c) 70%,#fff);flex:none}
+.badge .ic{width:20px;height:20px}
+.clist li{flex-direction:row;align-items:flex-start;gap:12px}
+.clist li>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--acc2);color:var(--acc);flex:none}
+.ih{display:flex;align-items:center;gap:10px}.ih .ic{color:var(--acc);width:22px;height:22px}
+/* quotes */
+.quotes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.quotes::-webkit-scrollbar{display:none}
+.quotes blockquote{flex:0 0 min(100%,560px);scroll-snap-align:start}
+.ctl{display:flex;align-items:center;gap:12px;margin-top:18px}
+.ctl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.ctl button:hover{background:var(--ink);color:var(--bg)}
+.ctl span{color:var(--mute);font-size:14px}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+blockquote{justify-content:flex-start}
+.qt{position:relative;max-height:13.5em;overflow:hidden}
+.qt.open{max-height:none}
+.qt:not(.open):has(+ .more)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3em;background:linear-gradient(transparent,var(--card))}
+.qt p{font:500 17px/1.6 Inter,sans-serif;margin:0 0 10px}
+.qt p:first-child{font:600 clamp(18px,1.7vw,20px)/1.45 "Plus Jakarta Sans",sans-serif;letter-spacing:-.01em}
+.more{align-self:flex-start;background:none;border:0;color:var(--acc);font:600 15px Inter,sans-serif;cursor:pointer;padding:10px 0;min-height:44px}
+.who{margin-top:auto}
+.who span{display:block}
+.who{display:flex;align-items:center;gap:12px}
+.av{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--acc2);color:var(--acc);display:grid;place-items:center;font:800 16px "Plus Jakarta Sans",sans-serif;flex:none}
+.who b{display:block}.who span{color:var(--mute);font-size:14px}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+
+/* contact */
+.contact{padding-top:0}
+.cbox{background:var(--acc);color:#fff;border-radius:36px;padding:clamp(32px,6vw,80px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end;position:relative;overflow:hidden}
+.cbox h2{font-size:clamp(38px,5.6vw,72px);letter-spacing:-.04em;line-height:.98}
+.cbox p{color:#dfe5ff;font-size:18px;margin-top:16px}
+.cbox .acts{display:flex;flex-direction:column;gap:10px;position:relative}
+.cbox .btn{background:#fff;color:#0f0f12;border:0;justify-content:space-between}
+.cbox .btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.cbox .mail{font-size:15px;color:#dfe5ff;overflow-wrap:anywhere;padding-left:4px}
+.cbox svg{position:absolute;right:-60px;top:-60px;width:260px;opacity:.18}
+@media(max-width:820px){.cbox{grid-template-columns:1fr}}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){.fan .sc{transition:none}html{scroll-behavior:auto}.marq .row{animation:none}.btn,.card,.vis img{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal">
+  <a class="logo" href="#topo" aria-label="Início"><img src="foto-perfil.jpg" alt="Gabriel Cardoso"></a>
+  <div class="links"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#trajetoria">Trajetória</a><a href="#cursos">Cursos</a><a href="#recomendacoes">Recomendações</a><a href="#habilidades">Habilidades</a><a href="curriculo.html">Currículo</a></div>
+  <a class="cta" href="#contato">Contato</a>
+</nav>
+
+<header class="hero" id="topo"><div class="w bento">
+  <div class="b b-main">
+    <div class="hl"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div>
+      <h1>Gabriel<br><span>Cardoso</span></h1>
+    </div>
+    <div class="hr">
+      <p class="role">Product Owner · Produtos digitais · Agilidade</p>
+      <p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran.</p>
+      <div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><a class="btn" href="#contato">Fale comigo</a></div>
+    </div>
+  </div>
+  <div class="b b-stat dark"><strong>11</strong><span>produtos digitais no portfólio</span></div>
+  <div class="b b-stat"><strong id="ncourses"></strong><span>cursos e certificações</span></div>
+  <div class="b b-stat"><strong id="yrs">9</strong><span>anos trabalhando com tecnologia</span></div>
+  <div class="b b-stat"><strong>3 MBAs</strong><span>2 concluídos e 1 em andamento</span></div>
+</div></header>
+
+<div class="marq" aria-hidden="true"><div class="row" id="marq"></div></div>
+
+<section id="sobre"><div class="w">
+  <div class="txt">
+    <div class="kick">Sobre mim</div>
+    <p class="big">Sou Product Owner com formação em Sistemas de Informação e passagem por suporte, infraestrutura e desenvolvimento, o que me ajuda a unir visão técnica e de negócio.</p>
+    <p>Hoje, como PO Pleno na Inovvati Tecnologia, cuido dos serviços digitais do Detran-MS (Portal e App Meu Detran) e de apps internos como Agente Digital MS e Vistoria: conduzo o time ágil, priorizo o backlog, garanto integrações com APIs e acompanho métricas para evoluir os produtos com foco no cidadão.</p>
+    <p>Antes, fui PO por quase cinco anos no Marketplace Agro2Business, de Júnior a Pleno, liderando também o time comercial e atuando no desenvolvimento full stack. Comecei em TI em 2017, com suporte técnico, redes e servidores, inclusive na central de dados do Exército. Sou MBA em Metodologias Ágeis e em Gestão de Projetos, e estou cursando o MBA em Inteligência Artificial para Negócios.</p>
+  </div>
+</div></section>
+
+<section id="produtos" class="prod"><div class="w">
+  <div class="head">
+    <div><div class="kick">Portfólio</div><h2>Produtos em que atuei</h2></div>
+    <p>Do setor público ao agronegócio: apps, portais, marketplace e autoatendimento, sempre como Product Owner.</p>
+  </div>
+  <div class="tabs" role="group" aria-label="Filtrar por cliente" id="tabs"></div>
+  <div class="grid" id="proj"></div>
+</div></section>
+
+<section id="trajetoria"><div class="w">
+  <div class="head"><div><div class="kick">Trajetória</div><h2>Experiência</h2></div></div>
+  <div class="rows" id="exp"></div>
+</div></section>
+
+<section id="cursos" style="padding-top:0"><div class="w">
+  <div class="head"><div><div class="kick">Formação</div><h2>Cursos e certificações</h2></div><p>Formação acadêmica e todos os cursos do meu LinkedIn, organizados por área.</p></div>
+  <div class="panel acad"><h3 class="ih"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Formação acadêmica</h3><ul class="list" id="acad"></ul></div>
+  <div class="tabs ctabs" role="group" aria-label="Filtrar cursos por área" id="ctabs"></div>
+  <ul class="clist" id="clist"></ul>
+  <div class="cmore"><button type="button" class="btn" id="cmore" aria-controls="clist" aria-expanded="false"></button></div>
+</div></section>
+
+<section id="recomendacoes" style="padding-top:0"><div class="w">
+  <div class="head"><div><div class="kick">Recomendações</div><h2>11 recomendações de quem trabalhou comigo</h2></div></div>
+  <div class="car"><div class="quotes" id="quotes" tabindex="0" aria-label="Recomendações"></div>
+  <div class="ctl"><button type="button" id="prev" aria-label="Anterior">←</button><span id="pos"></span><button type="button" id="next" aria-label="Próxima">→</button></div></div>
+  <p class="note">As 11 recomendações recebidas no LinkedIn, com o texto original.</p>
+</div></section>
+
+<section id="habilidades" style="padding-top:0"><div class="w">
+  <div class="head"><div><div class="kick">Competências</div><h2>Habilidades</h2></div><p>As competências do meu LinkedIn, agrupadas por área.</p></div>
+  <div class="sgrid" id="skills"></div>
+</div></section>
+
+<section id="contato" class="contact"><div class="w">
+  <div class="cbox">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="#fff" stroke-width="2"/><circle cx="50" cy="50" r="30" fill="none" stroke="#fff" stroke-width="2"/><circle cx="50" cy="50" r="12" fill="#fff"/></svg>
+    <div>
+      <h2>Vamos construir o próximo produto?</h2>
+      <p>Aberto a conversas sobre produto, projetos e novas oportunidades.</p>
+    </div>
+    <div class="acts">
+      <a class="btn" href="mailto:gabrielcardosotg11@gmail.com">Enviar e-mail <span>→</span></a>
+      <button class="btn o" type="button" id="copy">Copiar e-mail <span id="copyok">⧉</span></button>
+      <a class="btn o" href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn <span>↗</span></a>
+      <div class="mail">gabrielcardosotg11@gmail.com</div>
+    </div>
+  </div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagens do projeto">
+  <header><b id="lbt"></b><button type="button" id="lbx" aria-label="Fechar">✕</button></header>
+  <div class="track" id="lbtrack" tabindex="0"></div>
+  <footer><button type="button" id="lbp" aria-label="Imagem anterior">←</button><span id="lbn"></span><button type="button" id="lbnx" aria-label="Próxima imagem">→</button></footer>
+</div>
+
+<footer><div class="w"><span>© <span id="yr"></span> Gabriel Cardoso</span><span>Campo Grande, Mato Grosso do Sul</span></div></footer>
+
+<script>
+{
+const D = {
+  marq: ['Detran-MS', 'Inovvati Tecnologia', 'Agro2Business', 'UFMS', 'Scrum', 'SAFe', 'Lean Six Sigma', 'Design thinking', 'Power BI', 'Azure DevOps'],
+  skills: [
+    ['Produto', ['Product owner', 'Gestão de produto de software', 'Gestão do ciclo de vida do produto', 'Análise de requisitos', 'Análise de negócios', 'Gestão de stakeholders', 'Prova de conceito', 'Growth Hacking']],
+    ['Agilidade', ['Scrum', 'Kanban', 'Metodologias ágeis', 'Gestão ágil de projetos', 'Scaled Agile Framework (SAFe)', 'Nexus', 'Liderança ágil', 'Metodologia OKR', 'Metodologias ágeis e em cascata']],
+    ['UX e design', ['Design thinking', 'Experiência do usuário (UX)', 'Design de experiência do usuário', 'Pesquisa de experiência do usuário', 'Design de interface do usuário', 'Teste de interface do usuário', 'Figma']],
+    ['Projetos e estratégia', ['Gestão de projetos de software', 'Planejamento de projetos', 'Estimativa de projetos', 'Gestão de portfólio de projetos', 'Governança de projetos', 'Planejamento estratégico', 'Balanced Scorecard', 'Análise SWOT', 'Indicadores-chave de desempenho', 'Gestão de tempo']],
+    ['Processos e qualidade', ['Lean Six Sigma', 'Pensamento Lean', 'Metodologia Kaizen', 'Metodologia DMAIC', 'Ciclo PDCA', '5S', 'SIPOC', 'Mapeamento de processos', 'Mapeamento do fluxo de valor', 'Melhoria de processos', 'Melhoria contínua', 'Gerenciamento de processos de negócios', 'BPMN', 'Automação de processos', 'Garantia de qualidade', 'Planejamento de testes', 'Documentação de software', 'Gestão de conformidade']],
+    ['Liderança e pessoas', ['Liderança', 'Liderança de equipe', 'Gestão de equipes', 'Gestão de pessoas', 'Gestão de desempenho', 'Motivação de equipes', 'Feedback construtivo', '360 Feedback', 'PDI', 'Inteligência emocional', 'Comunicação', 'Comunicação interpessoal', 'Habilidades de apresentação', 'Facilitação de reuniões', 'Condução de reuniões', 'Planejamento de reuniões']],
+    ['Ferramentas e IA', ['Azure DevOps', 'Microsoft Power BI', 'Microsoft Power Automate', 'Bizagi Modeler', 'Camunda BPM', 'Copilot', 'ChatGPT', 'Claude', 'Google Gemini', 'NotebookLM', 'Gamma AI', 'Engenharia de prompts']],
+    ['Tecnologia e dados', ['SQL', 'Banco de dados', 'Análise de dados', 'Habilidades analíticas', 'Python', 'Tecnologia da informação']]
+  ],
+  proj: [
+    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', feat: 1, d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
+    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
+    {g: 'Detran-MS', t: 'Agente Digital MS', imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
+    {g: 'Detran-MS', t: 'Vistoria Veicular', imgs: ['vistoria-1','vistoria-2'], when: 'nov. 2024 a hoje', v: 'phone', c: '#22c55e', bg: '#0c2f2b', d: 'App que digitaliza a vistoria de veículos, com fluxos e requisitos alinhados às áreas de negócio.'},
+    {g: 'Detran-MS', t: 'Totem de Autoatendimento', imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e integrações com a base do Detran para o novo totem.'},
+    {g: 'Inovvati', t: 'Portal Carreiras', web: 'carreiras-web', imgs: ['carreiras-web','carreiras-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#a855f7', bg: '#241536', d: 'Plataforma de vagas e candidaturas, pensada para candidatos e recrutadores, com RH e tecnologia.'},
+    {g: 'Inovvati', t: 'Site institucional', web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
+    {g: 'Agro2Business', t: 'Marketplace Agro2Business', web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', feat: 1, d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
+    {g: 'Agro2Business', t: 'Leilão Reverso', web: 'leilao-web', imgs: ['leilao-web','leilao-1'], when: 'dez. 2020 a abr. 2025', v: 'web', c: '#f59e0b', bg: '#2e220a', d: 'Modelo de negociação competitiva entre compradores e fornecedores: regras, funcionalidades e fluxos.'},
+    {g: 'Agro2Business', t: 'AgroNews', web: 'agronews-web', imgs: ['agronews-web','agronews-1'], when: 'dez. 2020 a mar. 2025', v: 'web', c: '#84cc16', bg: '#1a2410', d: 'Portal de notícias do agronegócio, das categorias de conteúdo à experiência do leitor.'},
+    {g: 'Agro2Business', t: 'AgroVagas', web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
+  ],
+  exp: [
+    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate) e valido protótipos no Figma.'},
+    {when: 'nov. 2023 a mai. 2025', t: 'Product Owner Pleno', org: 'Marketplace Agro2Business.com · Remoto', d: 'Promovido a Pleno: além do time técnico, passei a gerir o time comercial com métodos ágeis e growth hacking, analisei dados com Power BI e Google Analytics, apoiei decisões de produto e de negócio, captação de investimentos e relatórios ao CEO e investidores, e selecionei e supervisionei estagiários.'},
+    {when: 'dez. 2020 a nov. 2023', t: 'Product Owner Júnior', org: 'Marketplace Agro2Business.com · Remoto', d: 'Comecei como PO liderando produtos digitais: backlog e cerimônias com Scrum e Kanban (ZenHub, GitLab, Trello, Space), melhoria contínua com feedback de usuários, SEO e mídia paga. Também atuei no desenvolvimento full stack com Ruby on Rails e JavaScript, Docker, Git, testes com BDD e RSpec e integrações com gateways de pagamento.'},
+    {when: 'out. 2020 a fev. 2021', t: 'Analista de Sistemas (estágio)', org: 'Alvorada Produtos Agropecuários', d: 'Monitoramento de servidores Windows Server, permissões de usuários, suporte remoto, VPNs, documentação de processos e automações internas.'},
+    {when: 'fev. 2019 a jan. 2020', t: 'Analista de Sistemas', org: 'Exército Brasileiro · 20º Regimento de Cavalaria Blindado', d: 'Central de Processamento de Dados: manutenção de computadores, cabeamento estruturado, administração de servidores Linux e suporte técnico.'},
+    {when: 'ago. 2017 a fev. 2019', t: 'Analista Técnico de TI', org: 'Autônomo', d: 'Suporte técnico, infraestrutura de rede, servidores Windows e Linux, scripts de automação e bancos de dados para pequenas empresas.'}
+  ],
+  acad: [
+    ['MBA em Inteligência Artificial para Negócios', 'Centro Universitário Mario Pontes Jucá (UMJ)', 'dez. 2026 a abr. 2027 · em andamento'],
+    ['MBA em Gestão de Projetos', 'Centro Universitário Mario Pontes Jucá (UMJ)', 'jun. a dez. 2026'],
+    ['MBA em Metodologias Ágeis', 'Centro Universitário Mario Pontes Jucá (UMJ)', 'ago. 2025 a jun. 2026'],
+    ['Bacharelado em Sistemas de Informação', 'Universidade Federal de Mato Grosso do Sul (UFMS)', 'fev. 2019 a jul. 2023'],
+    ['Técnico em Informática', 'Escola Estadual Professora Hilda de Souza Ferreira', '2017 a 2019']
+  ],
+  courses: [
+    ['Agilidade e Scrum', [
+      ['Agile Coaching', 'FM2S', '2026'], ['Método SAFe (Scaled Agile Framework)', 'FM2S', '2025'], ['Método Kanban', 'FM2S', '2025'], ['Especialista Scrum', 'FM2S', '2025'], ['Metodologias Ágeis na Prática', 'FM2S', '2025'], ['OKR: Objectives and Key Results', 'FM2S', '2025'],
+      ['Scrum Foundation Professional Certificate (SFPC)', 'Certiprof', '2023'], ['Scrum Fundamentals Certified (SFC)', 'SCRUMstudy / VMEdu', '2023'],
+      ['Formação Gerente Ágil', 'Alura', '2023'], ['Agile avançado: crie modelos e descubra o Nexus', 'Alura', '2023'], ['Escalando Equipes Ágeis', 'Alura', '2023'], ['Organização de Equipes Ágeis', 'Alura', '2023'], ['Gestão Ágil: liderando a mudança', 'Alura', '2023'], ['A Empresa Ágil: Business Agility', 'Alura', '2023'],
+      ['Scrum parte 6: revisão, retrospectiva e encerramento', 'Alura', '2023'], ['Scrum parte 5: executando projetos com Agile', 'Alura', '2023'], ['Scrum parte 4: planejando projetos com Agile', 'Alura', '2022'], ['Scrum parte 3: projetos com Agile', 'Alura', '2022'], ['Scrum parte 2: Manifesto Ágil, liderança e organização', 'Alura', '2022'], ['Scrum parte 1: gerencie seu projeto de forma ágil', 'Alura', '2022'],
+      ['Scrum: agilidade em seu projeto', 'Alura', '2022'], ['Agile na prática: técnicas para Gestão Ágil', 'Alura', '2022'], ['Agilidade: promovendo a transformação ágil', 'Alura', '2022']]],
+    ['Produto, UX e inovação', [
+      ['Inteligência Artificial Aplicada à Gestão de Produtos Digitais', 'PM3', '2026'], ['Introdução aos Processos de Desenvolvimento de Produto', 'FM2S', '2026'], ['Design Thinking (Atualizado)', 'FM2S', '2026'], ['Criatividade e Inovação', 'FM2S', '2026'], ['Atendimento ao Cliente', 'FM2S', '2026'], ['Gestão de produtos digitais: Produto vs. Projeto', 'Alura', '2023'], ['Design Thinking', 'FM2S', '2023']]],
+    ['Projetos e estratégia', [
+      ['PMO e Gestão de Portfólios', 'FM2S', '2026'], ['Gestão de Projetos com Inteligência Artificial', 'FM2S', '2026'], ['Gestão Financeira de Projetos', 'FM2S', '2026'], ['Essencial Finanças Corporativas', 'FM2S', '2026'], ['Balanced Scorecard e Gestão Estratégica', 'FM2S', '2026'], ['Técnicas de Negociação Estratégica', 'FM2S', '2026'], ['Gestão de Fornecedores', 'FM2S', '2026'], ['Gestão da Mudança', 'FM2S', '2026'], ['Ferramentas da Gestão de Riscos', 'FM2S', '2026'], ['Microsoft Project na Prática', 'FM2S', '2026'], ['Gestão de Contratos', 'FM2S', '2026'],
+      ['Gestão de Projetos', 'FM2S', '2025'], ['Gestão de Documentos', 'FM2S', '2025'], ['Planejamento Estratégico', 'FM2S', '2025'], ['Fundamentos da Gestão de Projetos', 'FM2S', '2025']]],
+    ['Processos, qualidade e Lean', [
+      ['FMEA: Análise dos Modos de Falha e seus Efeitos', 'FM2S', '2026'], ['Fundamentos da Excelência Operacional', 'FM2S', '2026'], ['Introdução ao Business Process Management (BPM)', 'FM2S', '2026'], ['Certificação Lean Seis Sigma White Belt', 'FM2S', '2026'], ['Metodologias para Excelência Operacional', 'FM2S', '2026'], ['Certificação Lean Seis Sigma Yellow Belt', 'FM2S', '2025'], ['Gestão de Processos', 'FM2S', '2025'], ['Introdução ao Lean', 'FM2S', '2025']]],
+    ['Liderança e pessoas', [
+      ['Liderança de Alta Performance: Pessoas, Estratégia e Gestão', 'Universidade de São Paulo', '2026'], ['Cultura e Clima Organizacional', 'FM2S', '2026'], ['Comunicação para Inspirar', 'FM2S', '2026'], ['Gestão de Equipes: Estruturação', 'FM2S', '2026'], ['Fundamentos da Gestão e Liderança', 'FM2S', '2026'], ['Técnicas de Apresentação de Alto Impacto', 'FM2S', '2026'], ['Técnicas de Feedback', 'FM2S', '2026'], ['Gestão de Pessoas', 'FM2S', '2026'], ['Gestão de Conflitos', 'FM2S', '2026'], ['Comunicação Assertiva', 'FM2S', '2026'], ['Ética e Etiqueta Profissional', 'FM2S', '2026'], ['Produtividade na Prática para Equipes', 'FM2S', '2026'], ['Gestão do Tempo', 'FM2S', '2026'], ['Fundamentos da Gestão de Equipes', 'FM2S', '2026'],
+      ['Liderança ambidestra: inovação e resultados', 'Alura', '2025'], ['Delegação de tarefas: obtenha o melhor do seu time', 'Alura', '2025'], ['Princípios do trabalho em equipe', 'Alura', '2025'], ['Mindset digital: liderança remota', 'Alura', '2025'], ['Hábitos na liderança: boas práticas', 'Alura', '2025'], ['Liderança: práticas de gestão e melhorias', 'Alura', '2025'], ['Liderança: missão e propósito de liderar pessoas', 'Alura', '2025'], ['Gestão Pessoal Profissional', 'Instituto Mix de Profissões', '2016']]],
+    ['Dados, governança e compliance', [
+      ['Power BI', 'FM2S', '2026'], ['Técnicas de Relatórios Gerenciais', 'FM2S', '2026'], ['Governança Corporativa', 'FM2S', '2026'], ['Fundamentos de Compliance', 'FM2S', '2026'], ['LGPD: Lei Geral de Proteção de Dados', 'FM2S', '2026']]],
+    ['IA e automação', [
+      ['Copilot Pro: funcionalidades', 'Alura', '2025'], ['Power Automate: fluxos de trabalho automatizados', 'Alura', '2025']]],
+    ['Tecnologia e desenvolvimento', [
+      ['Gitlab CI e Docker: pipeline de entrega contínua', 'Alura', '2022'], ['Orientação a Objetos com Java', 'ITA', '2021'], ['HTML, CSS, and Javascript for Web Developers', 'Johns Hopkins University', '2020'], ['Introdução à Ciência da Computação com Python', 'Universidade de São Paulo', '2020'],
+      ['Google IT Support Professional Certificate', 'Google', '2020'], ['IT Security: Defense against the digital dark arts', 'Google', '2020'], ['System Administration and IT Infrastructure Services', 'Google', '2020'], ['Operating Systems and You: Becoming a Power User', 'Google', '2020'], ['The Bits and Bytes of Computer Networking', 'Google', '2020'], ['Technical Support Fundamentals', 'Google', '2020'],
+      ['Infomix Individualizado (Informática Básica)', 'Instituto Mix de Profissões', '2016'], ['Especialização em Redes Sociais', 'Cebrac', '2011']]]
+  ],
+  quotes: [
+    {who: 'Debora Matzenbacher', role: 'Engenheira de Software Backend', rel: 'Respondia diretamente a Gabriel · jul. 2026', x: 'O Gabriel é um exemplo de profissional completo. Ele possui um domínio impressionante tanto da área técnica quanto da área de negócio, o que o torna um Product Owner totalmente diferenciado. Sua experiência prévia como desenvolvedor traz uma visão estratégica e prática que agrega muito valor às decisões e direcionamentos do time.\nComo PO do meu time, posso afirmar com segurança que o Gabriel não é apenas um chefe, mas um verdadeiro líder. Ele está sempre disposto a ir além do que é esperado e até mesmo além das suas atribuições para apoiar quem precisa. Essa postura cria um ambiente de confiança, colaboração e segurança para todos.\nOutro ponto que se destaca é a forma como ele lida com as pessoas. Seu lado humano caminha junto com o seu profissionalismo, ele se preocupa genuinamente com o bem-estar do time, com a felicidade das pessoas e com a qualidade das entregas. Essa combinação de competência técnica, visão de negócio e cuidado com o time faz toda a diferença nos resultados.'},
+    {who: 'Carlos Tiago Silva Costa', role: 'Tech Lead e Software Architect', rel: 'Trabalhou na mesma equipe · nov. 2025', x: 'Como Tech Lead do time, tenho o privilégio de trabalhar lado a lado com o Gabriel como nosso Product Owner e de acompanhar de perto o quanto ele é um profissional diferenciado. Sua atuação vai muito além do papel de organizar backlog: ele entrega visão, clareza e direção para o time de uma forma extremamente madura e estratégica.\nO Gabriel demonstra uma competência técnica e de gestão que impressiona. Seu vasto conhecimento dos produtos, processos e regras de negócio permite que ele traduza necessidades complexas em demandas claras, priorizadas e realmente alinhadas ao valor que precisamos entregar. Ele tem uma capacidade excepcional de gerenciar backlog, organizar demandas, acompanhar entregas e, principalmente, manter todas as peças funcionando em harmonia — pessoas, prioridades e resultados.\nO comprometimento dele com o time e com o projeto é evidente em cada detalhe: na forma como participa, como se antecipa a problemas, como se comunica e como garante que nada fique para trás. Sua postura sempre proativa faz com que o time consiga trabalhar com segurança, ritmo e confiança. Mesmo nos momentos mais difíceis, ele mantém o foco, a calma e a clareza, direcionando o time para o caminho certo.\nAlém da competência técnica, o Gabriel se destaca muito pela forma humana e respeitosa com que conduz o dia a dia. Ele cria um ambiente leve, transparente e colaborativo, onde todos se sentem ouvidos e valorizados. É alguém que sabe cuidar do time, sabe quando apoiar e quando desafiar, e isso faz uma diferença enorme na qualidade das entregas.\nO trabalho do Gabriel eleva o nível de qualquer equipe. É um PO completo: estratégico, organizado, presente, maduro e profundamente comprometido com o sucesso do produto e das pessoas.\nQualquer time que tenha o Gabriel será, sem dúvida, um time de sucesso. E eu tenho muito orgulho de fazer parte dessa jornada ao lado dele.'},
+    {who: 'Flávio Augusto', role: 'Flutter Engineer', rel: 'Trabalhou na mesma equipe · nov. 2025', x: 'O Gabriel Cardoso é um líder de primeira e um profissional que eu super recomendo!\nEle não é só bom no que faz (como Product Owner e Analista de Requisitos), ele se destaca por ser muito gente boa e parceiro. O jeito dele de liderar é sensacional, porque ele realmente se importa com o time.\nÉ o tipo de pessoa que está sempre disposta a ouvir, de verdade. Não importa se é uma sugestão para melhorar o projeto ou se é algo mais pessoal que a equipe precisa. Ele dá a atenção, acolhe e faz o possível para ajudar.\nO comprometimento dele com o time é visível no dia a dia. Sem dúvida, o Gabriel é um profissional incrível que faz toda a diferença no ambiente e nos resultados.'},
+    {who: 'Carina Oshiro Yanaze', role: 'Full Stack Software Engineer', rel: 'Respondia diretamente a Gabriel · nov. 2025', x: 'O Cardoso, para alguns Gabriel, é um profissional extremamente capacitado.\nMuito respeitoso e educado na sua forma de se comunicar, age na equipe com diferencial de colocar em todos o empenho necessário para o time caminhar ou às vezes correr.\nÉ prazeroso trabalhar com ele, uma vez que possui uma maneira de ser muito fácil de lidar, com o profissionalismo no topo das suas considerações.\nPreza pela qualidade e tempestividade das entregas, o que carateriza ser propriamente um “dono do produto” assertivo e mediador nas falas técnicas e de gestão.'},
+    {who: 'Ana Paula Ferreira Barroso de Castro', role: 'Bacharela em Sistemas de Informação', rel: 'Trabalhou na mesma equipe · mai. 2025', x: 'Profissional dedicado, competente e sempre disposto a colaborar. Uma excelente adição a qualquer equipe!'},
+    {who: 'Bruno Pavarine de Sá Campos', role: 'Tech Lead e cofundador da Agro2Business', rel: 'Supervisionava Gabriel diretamente · abr. 2025', x: 'Tive o privilégio de trabalhar com o Gabriel na Agro2business por alguns anos, acompanhando em primeira mão sua evolução e posso atestar suas qualidades profissionais e éticas.\nGabriel é um profissional responsável, comprometido, dedicado e que está sempre em busca de propor soluções adequadas, utilizando-se de raciocínio lógico, analítico e criativo. Sempre esteve disposto a ajudar no que fosse preciso ainda que muita das vezes isso significasse adentrar em domínios específicos que não fossem referentes às suas atribuições imediatas. Além disso, sempre se mostrou muito pró-ativo e nunca foi necessário aplicar nenhuma técnica de micro-management para que ele pudesse desempenhar bem sua função.\nEspero que nossos caminhos se cruzem novamente no futuro.'},
+    {who: 'Isaac Alencar', role: 'Full Stack Engineer', rel: 'Respondia diretamente a Gabriel · abr. 2025', x: 'Tive o privilégio de trabalhar ao lado de Gabriel na Agro2Business, onde ele atuou como Product Owner e também supervisionou meu estágio. Sua capacidade de liderança, organização e comprometimento sempre me inspiraram e fizeram toda diferença no meu desenvolvimento profissional e pessoal.\nÉ um profissional impecável, extremamente dedicado, que conduz projetos com clareza, empatia e excelência. Sou muito grato por todo o apoio, aprendizado e pela parceria nesse período. Sem dúvidas, quem tiver a oportunidade de trabalhar com ele estará ao lado de alguém que faz a diferença no time!'},
+    {who: 'Alessandro Furtado', role: 'Analista de Qualidade', rel: 'Trabalhou com Gabriel em outra equipe · abr. 2025', x: 'Gabriel sempre demonstrou muita proatividade e esforço em tudo o que fazia quando trabalhávamos juntos, sempre apresentou as histórias de usuário e conduziu as reuniões de forma exemplar e didática.'},
+    {who: 'Thiago de Paula Mateus', role: 'Fundador do Marketplace Agro2Business.com', rel: 'Supervisionava Gabriel diretamente · abr. 2025', x: 'O Gabriel é um profissional diferenciado, muito aplicado, inteligente e com um enorme potencial de crescimento.\nTeremos sempre as portas abertas para ele.\nEstamos juntos na torcida para que o Gabriel continue realizando os seus sonhos.\nObrigado por fazer parte da Agro2Business'},
+    {who: 'Victor Hugo Bustamonte', role: 'Analista de Requisitos e de Negócios', rel: 'Respondia diretamente a Gabriel · abr. 2025', x: 'Trabalhar com o Gabriel como PO foi uma experiência muito positiva. Ele sempre teve uma escuta ativa, trouxe ideias valiosas e ajudou bastante o time a enxergar soluções que muitas vezes não estavam tão claras. Além do lado técnico, é uma pessoa acessível, parceira e com uma visão de produto que realmente faz a diferença. Fico feliz por ter trabalhado ao lado dele e recomendo de olhos fechados.'},
+    {who: 'Johnny Michael', role: 'Desenvolvedor Mobile', rel: 'Trabalhou na mesma equipe · abr. 2025', x: 'Ótimo profissional, muito dedicado e disciplinado.'}
+  ]
+
+};
+
+const I = {
+  phone: '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>',
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
+  kiosk: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  cart: '<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>',
+  gavel: '<path d="m14 13-7.5 7.5a2.12 2.12 0 0 1-3-3L11 10"/><path d="m16 16 6-6M8 8l6-6M9 7l8 8M21 11l-8-8"/>',
+  news: '<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/>',
+  bag: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+  shield: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+  layers: '<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>',
+  car: '<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+  building: '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>',
+  sprout: '<path d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8zM14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>',
+  cycle: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+  bulb: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/>',
+  target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+  flow: '<rect x="3" y="3" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect x="13" y="13" width="8" height="8" rx="2"/>',
+  users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+  chart: '<path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/>',
+  spark: '<path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/>',
+  code: '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',
+  cap: '<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>'
+};
+const ic = k => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${I[k] || ''}</svg>`;
+const PI = {'Aplicativo Meu Detran': 'phone', 'Portal Meu Detran 2.0': 'globe', 'Agente Digital MS': 'shield', 'Vistoria Veicular': 'car', 'Totem de Autoatendimento': 'kiosk', 'Portal Carreiras': 'bag', 'Site institucional': 'globe', 'Marketplace Agro2Business': 'cart', 'Leilão Reverso': 'gavel', 'AgroNews': 'news', 'AgroVagas': 'bag'};
+const GI = {'Todos': 'layers', 'Detran-MS': 'car', 'Inovvati': 'building', 'Agro2Business': 'sprout'};
+const CI = {'Todas': 'layers', 'Agilidade e Scrum': 'cycle', 'Produto, UX e inovação': 'bulb', 'Projetos e estratégia': 'target', 'Processos, qualidade e Lean': 'flow', 'Liderança e pessoas': 'users', 'Dados, governança e compliance': 'chart', 'IA e automação': 'spark', 'Tecnologia e desenvolvimento': 'code'};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const AV = {'Debora Matzenbacher': 'data:image/jpeg;base64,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', 'Carlos Tiago Silva Costa': 'data:image/jpeg;base64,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', 'Flávio Augusto': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCABAAEADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5hxS4opaABRkj+lel+Avgvr/jzT/tsbpp+lMflmkXLzY7qB29zXD+GdN/tnX7DTtpb7TMsWPqcV9nSeIIfB9hbW50a6awVVhR7d0yuBj/AFZIOPTvQB85eLPgHcaDEZrDUjc+XziSPb+WK8puY5ra6eG4XDgkGvrvx54p0TSNIJ1K5nWS5B8mIREyuD/s18s+K/LkvjIkcyAngSoUbB9qAMY8CkpzU2gCUHjFOzTAaXNAHrn7O+h2GseIp5rmNWubN4JoXP8AD8xzj+te/wDiz4c2PiLULV7m7u4gJhKQkxCMfQLXzh+z/rj6X48htdw8i7Qh1I5JUEjB/OvpHxXq88slvbWdjNeeZbsWkUMViDcYwCBk88kjFAHmXxfVm+J2m26O0ZjsNkTDny25w31xXi/jbQLjRbx1ur4XkjkPu7/jXWeN7qbSfG9pfSpLOyAARnChwuQMBWYDA4x3ri/GGsHU9QeYkkMOAeoFAHOMcUw80rGm5oAlFaGm6FqOrtiztXkXu5GFH4mu18L/AA+hhsYNR1eLfLL86W7cKi9iw7muiub1LFrdUCLGPNbAGAFVOn54oAyfAnw9EWvafLdalJFP5o2G34CMPc9a9Zv/AIiXHhC5uNL8T2oSNwVWdQfLnGMAg9j7GvOra6lt7bTpEcrMGJDf7W3Iz+VekTeJ9B8d6N9n1FYkvUTEsDkAkjuhPUGgDwjxXr+iNIZNJtQJGdmBDk7MngCuMuppJZS8hyzcmut8YeHbbSr6VrYFYcnAOBXKNbOzMzDGBnB7CgCuQ2M44plasFmSnTNR3lgFj8yMYPf3FAHseqanvmIzjD7CP9hhgH865qeVrxLGMHLNZspP+28oU/oDTtVugVaTJJA2t785FUtDmMsks7AlI1CJx3LOR/PNAG5qFwIrKOROkVymPociqN8N8jxcdN6/j1/Wk1KfOnyRg/8ALaEA++T/AEqK7mIktnPGGaM/j0oAo/2UtzN+9GIoxlie/sKoSWomtr25IGGGVx2GcD+Vapu/MR0Q5VUaRiO/YD86jZAljNB/0xx+OKAM1YBAxOPunNUr3bHHJEOdoIH0yMfoav3U6om891U/mKxLi4a4YBe6gH8P/rCgD//Z', 'Carina Oshiro Yanaze': 'data:image/jpeg;base64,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', 'Ana Paula Ferreira Barroso de Castro': 'data:image/jpeg;base64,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', 'Bruno Pavarine de Sá Campos': 'data:image/jpeg;base64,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', 'Isaac Alencar': 'data:image/jpeg;base64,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', 'Alessandro Furtado': 'data:image/jpeg;base64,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', 'Thiago de Paula Mateus': 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCABAAEADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDzr4S/B9/Epi1zX42TSwd0NuThrrB6n0T+f0r6OtYobSBIoUSKKNQqqowqgdBXO+Cwtt4U0mM9Rax8d+lbUReZ8jBwev8ACv8Aia6oQUUrGCqWVkWTcFtpBKgnj1f6D0qbexQFwFPcVFGEiY5O5zySetK0gzyQCeAD3rRlR01YkkpjRiMZHcnAFOmYtbkkjJQ9OnSo0K8gqGx830pjSmS1LFgzbWzg5qovS5cjwib7zfU1Aanm+8frUDd68WU9R2Pa9DjS10SyDbQFto1JPb5R/jVuK6Z2EcSFVB5JHb6dvx/KqOxkVIicJGioAPYVYtnJwvARRgKO5r2re6jCOxeL4kYhvbAFUJpJpNWhHPkxxM5PYk8VIZz823JJJPIqj9nluSGupSQRzGhwv/16ibLcb2NeOYDPfI7UyabNqx4zsPT6VW89IY+nHC4FFw4SF1UAAKRgfSpUvdZcjxeTOSTUDd6sSVE6qWO3OPfrXz7nqy7HscznzH4B55z3ogZw+7GF9T/n/CnuUUZwNx5yetV2m96+jb0OeC00JWn5YAHg8kmgTVSeYKSR9SaydR8ZaFpIP23VbWIj+HeC35Cuec0tzVHSbgwxkr/u96bcyZhf/dPXr0rzu5+KWm6sJNP0We5FzIjbLgIFVSBnq1cN/wALL8XaVbS29zcRTs/zI0qZZF6YHrXI8XHmcCpLljzM6RoyxPFSwaTd3J/dW8j577aj+GV3Prd9FLfMHVUYlVGBntXrCNDCMJEoPrivEjNSk1KSVj4jiLi6pl1b6vSppu17s4rV/iFpukauNIhs7ua9dlUl+Bk9Mkn3rZ1t7mx0e7u2uhE0UTMuxBwccda8q1m4F38TWlXlBdJ+OAK9D8baog8M6hkAKYWGG7HFbV8fWlKKvuedmeZ41zw0KcmuazdvkeDal4q1rWmb7bql3Kp6KZCF/IYqhGkatkbd2cZ61VR8ZP61Nb53gY5PSu9n6CtFc9C+H+i2Grxqhkkjuo7lJZ5AC2y2U9gO5JPX2rsvHeh+HZdEittMtoYmm3TCQj96cA8knvwePcVnfCfRLz/hEPEmt2U3lzwbY1jJ+VwqszA/piua0Se+1DSptVupj/q5TGinG0DgkDpXzVRzq4qU4y0g7W82jorztQUUtze+Fx8iwWftkivSDfiNcZwMcACvO/hm0MmmSQI4aSJ8NweM84HrXdGzc9sEjnCmuSvWca0k11PgOJ8jWIxMa/NZWt9x/9k=', 'Victor Hugo Bustamonte': 'data:image/jpeg;base64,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', 'Johnny Michael': 'data:image/jpeg;base64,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'};
+const ini = n => n.split(' ').filter(Boolean).map(w => w[0]).filter((_, i, a) => i === 0 || i === a.length - 1).join('');
+
+const m = D.marq.map(x => `<span>${esc(x)}</span>`).join('');
+$('marq').innerHTML = m + m;
+$('skills').innerHTML = D.skills.map(([g, l]) => `<div class="sg panel"><h4>${esc(g)}</h4><div class="chips">${l.map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const vis = p => {
+  if (p.imgs) {
+    const n = p.imgs.length, lbl = `aria-label="Ver ${n > 1 ? n + ' imagens' : 'imagem'} de ${esc(p.t)}"`, z = `<span class="zoom">${n > 1 ? n + ' imagens' : 'Ampliar'}</span>`;
+    if (p.web) {
+      const ph = p.imgs.find(x => x !== p.web);
+      return `<button type="button" class="open combo" data-t="${esc(p.t)}" data-imgs="${esc(p.imgs.join(','))}" ${lbl}><span class="br"><i></i><img src="img/p-${esc(p.web)}.jpg" alt="" loading="lazy"></span>${ph ? `<img class="sc mini" src="img/p-${esc(ph)}.jpg" alt="" loading="lazy">` : ''}${z}</button>`;
+    }
+    const l = p.imgs.slice(0, 3);
+    const inner = p.photo ? l.map(n => `<img class="ph" src="img/p-${esc(n)}.jpg" alt="" loading="lazy">`).join('') : l.map(n => `<img class="sc" src="img/p-${esc(n)}.jpg" alt="" loading="lazy">`).join('');
+    return `<button type="button" class="open fan n${l.length}${p.photo ? ' photos' : ''}" data-t="${esc(p.t)}" data-imgs="${esc(p.imgs.join(','))}" aria-label="Ver ${p.imgs.length > 1 ? p.imgs.length + ' imagens' : 'imagem'} de ${esc(p.t)}">${inner}<span class="zoom">${p.imgs.length > 1 ? p.imgs.length + ' imagens' : 'Ampliar'}</span></button>`;
+  }
+  if (p.img) return `<img src="img/${esc(p.img)}.jpg" alt="Telas do projeto ${esc(p.t)}" loading="lazy">`;
+  if (p.v === 'phone') return '<div class="mp"><div><i></i><i></i><i class="k"></i><i></i><i style="width:70%"></i></div></div>';
+  if (p.v === 'kiosk') return '<div class="kiosk"><div><i></i><i></i><i></i><i></i></div><span></span></div>';
+  return '<div class="mb"><div><i></i><i class="k"></i><i></i><i></i></div></div>';
+};
+const groups = ['Todos', ...new Set(D.proj.map(p => p.g))];
+let cur = 'Todos';
+const draw = () => {
+  $('tabs').innerHTML = groups.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${g === cur}">${ic(GI[g])}${esc(g)}</button>`).join('');
+  $('proj').innerHTML = D.proj.filter(p => cur === 'Todos' || p.g === cur).map(p =>
+    `<article class="card${p.feat && cur === 'Todos' ? ' feat' : ''}"><div class="vis" style="background:${esc(p.bg)};--c:${esc(p.c)}">${vis(p)}</div>
+     <div class="body"><div class="meta"><b>${esc(p.g)}</b><span>${esc(p.when)}</span></div><div class="ttl"><span class="badge" style="--c:${esc(p.c)}">${ic(PI[p.t])}</span><h3>${esc(p.t)}</h3></div><p>${esc(p.d)}</p></div></article>`).join('');
+};
+$('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cur = b.dataset.g; draw(); } });
+draw();
+
+$('exp').innerHTML = D.exp.map(e => `<div class="r"><div class="when">${esc(e.when)}</div><div><h3>${esc(e.t)}</h3><div class="org">${esc(e.org)}</div></div><p>${esc(e.d)}</p></div>`).join('');
+$('acad').innerHTML = D.acad.map(([t, o, w]) => `<li><div><b>${esc(t)}</b><em>${esc(o)}</em></div><small>${esc(w)}</small></li>`).join('');
+const allC = D.courses.flatMap(([g, l]) => l.map(c => [...c, g])).sort((a, b) => parseInt(b[2]) - parseInt(a[2]));
+$('ncourses').textContent = allC.length;
+let cc = 'Todas', cexp = false;
+const LIM = 9;
+const drawC = () => {
+  const gs = [['Todas', allC.length], ...D.courses.map(([g, l]) => [g, l.length])];
+  $('ctabs').innerHTML = gs.map(([g, n]) => `<button type="button" data-g="${esc(g)}" aria-pressed="${g === cc}">${ic(CI[g])}${esc(g)} · ${n}</button>`).join('');
+  const fl = allC.filter(c => cc === 'Todas' || c[3] === cc);
+  const mb = $('cmore'); mb.hidden = fl.length <= LIM; mb.setAttribute('aria-expanded', cexp); mb.innerHTML = cexp ? 'Mostrar menos <span>↑</span>' : `Ver mais ${fl.length - LIM} cursos <span>↓</span>`;
+  $('clist').innerHTML = (cexp ? fl : fl.slice(0, LIM)).map(([t, o, y, g]) => `<li><span class="cic">${ic(CI[g])}</span><div>${cc === 'Todas' ? `<em>${esc(g)}</em>` : ''}<b>${esc(t)}</b><span>${esc(o)} · ${esc(y)}</span></div></li>`).join('');
+};
+$('ctabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cc = b.dataset.g; cexp = false; drawC(); } });
+$('cmore').addEventListener('click', () => { const was = cexp; cexp = !cexp; drawC(); if (was) $('cursos').scrollIntoView({behavior: 'smooth'}); });
+drawC();
+$('quotes').innerHTML = D.quotes.map((q, i) => `<blockquote><div class="qt" id="qt${i}">${q.x.split('\n').map(p => `<p>${esc(p)}</p>`).join('')}</div>${q.x.length > 420 ? `<button type="button" class="more" data-i="${i}" aria-expanded="false">Ler recomendação completa</button>` : ''}<div class="who">${AV[q.who] ? `<img class="av" src="${AV[q.who]}" alt="" width="46" height="46" loading="lazy">` : `<div class="av">${esc(ini(q.who))}</div>`}<div><b>${esc(q.who)}</b><span>${esc(q.role)}</span><span>${esc(q.rel)}</span></div></div></blockquote>`).join('');
+$('quotes').addEventListener('click', e => { const b = e.target.closest('.more'); if (!b) return; const t = $('qt' + b.dataset.i); const o = t.classList.toggle('open'); b.setAttribute('aria-expanded', o); b.textContent = o ? 'Mostrar menos' : 'Ler recomendação completa'; });
+const qs = $('quotes');
+const cards = () => [...qs.children];
+const cur2 = () => { const x = qs.scrollLeft; let i = 0; cards().forEach((c, n) => { if (Math.abs(c.offsetLeft - qs.offsetLeft - x) < Math.abs(cards()[i].offsetLeft - qs.offsetLeft - x)) i = n; }); return i; };
+const go = d => { const l = cards(); const i = Math.max(0, Math.min(l.length - 1, cur2() + d)); qs.scrollTo({left: l[i].offsetLeft - qs.offsetLeft, behavior: 'smooth'}); };
+const upd = () => { $('pos').textContent = `${cur2() + 1} de ${cards().length}`; };
+$('prev').addEventListener('click', () => go(-1));
+$('next').addEventListener('click', () => go(1));
+qs.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } });
+qs.addEventListener('scroll', upd, {passive: true});
+upd();
+
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('gabrielcardosotg11@gmail.com'); $('copyok').textContent = 'Copiado ✓'; }
+  catch (e) { $('copyok').textContent = 'Copie abaixo'; }
+});
+const lb = $('lb'), tr = $('lbtrack');
+let last = null;
+const lbIdx = () => Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth + 16));
+const lbUpd = () => { $('lbn').textContent = `${lbIdx() + 1} de ${tr.children.length}`; };
+const lbGo = d => { const i = Math.max(0, Math.min(tr.children.length - 1, lbIdx() + d)); tr.children[i].scrollIntoView({behavior: 'smooth', inline: 'center', block: 'nearest'}); };
+const lbClose = () => { lb.classList.remove('on'); document.body.style.overflow = ''; if (last) last.focus(); };
+$('proj').addEventListener('click', e => {
+  const b = e.target.closest('.open'); if (!b) return;
+  last = b;
+  $('lbt').textContent = b.dataset.t;
+  tr.innerHTML = b.dataset.imgs.split(',').map((n, i) => `<div><img src="img/p-${esc(n)}.jpg" alt="${esc(b.dataset.t)}, imagem ${i + 1}"></div>`).join('');
+  lb.classList.add('on'); document.body.style.overflow = 'hidden';
+  tr.scrollLeft = 0; lbUpd(); $('lbx').focus();
+  const one = tr.children.length < 2; $('lbp').hidden = one; $('lbnx').hidden = one;
+});
+$('lbx').addEventListener('click', lbClose);
+$('lbp').addEventListener('click', () => lbGo(-1));
+$('lbnx').addEventListener('click', () => lbGo(1));
+tr.addEventListener('scroll', lbUpd, {passive: true});
+lb.addEventListener('click', e => { if (e.target === lb || e.target.parentElement === tr) lbClose(); });
+document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lbClose(); if (e.key === 'ArrowLeft') lbGo(-1); if (e.key === 'ArrowRight') lbGo(1); });
+{ const n = new Date(), y = n.getFullYear() - 2017 - (n.getMonth() < 7 ? 1 : 0); $('yrs').textContent = y + '+'; }
+$('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
