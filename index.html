@@ -325,13 +325,27 @@ nav.sc{box-shadow:0 12px 40px rgba(0,0,0,.14)}
 @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(34,197,94,.08)}}
 @media(prefers-reduced-motion:reduce){.b-main::before,.b-main h1.name span,.b-main .top,.b-main .bot,.status i{animation:none}.js .rv{opacity:1;transform:none;transition:none}.card::after,.btn.p::after{display:none}}
 footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}footer .w a{margin-left:0}
+
+.ia{padding-top:0}
+.aig{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.aic{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .3s ease,box-shadow .3s ease,border-color .3s}
+.aic::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--acc),transparent 55%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.0;transition:opacity .3s}
+.aic:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(59,91,253,.14)}
+.aic:hover::before{opacity:1}
+.aic h3{font-size:19px}
+.aic p{color:var(--mute);font-size:15px;margin:0}
+.aib{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--acc),#8b5cf6)}
+.aib .ic{width:22px;height:22px}
+.ait{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+.ait span{font:700 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-right:6px}
+.ait b{font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;background:var(--acc2);color:var(--acc)}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <nav aria-label="Principal">
   <a class="logo" href="#topo" aria-label="Início"><img src="foto-perfil.jpg" alt="Gabriel Cardoso"></a>
-  <div class="links" id="navlinks"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#trajetoria">Trajetória</a><a href="#cursos">Cursos</a><a href="#recomendacoes">Recomendações</a><a href="#codigo">Código</a><a href="curriculo.html">Currículo</a></div>
+  <div class="links" id="navlinks"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#ia">IA</a><a href="#trajetoria">Trajetória</a><a href="#cursos">Cursos</a><a href="#recomendacoes">Recomendações</a><a href="#codigo">Código</a><a href="curriculo.html">Currículo</a></div>
   <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
   <a class="cta" href="#contato">Contato</a>
 </nav>
@@ -339,7 +353,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header class="hero" id="topo"><div class="w bento">
   <div class="b b-main">
-    <div class="top"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div><p class="role">Product Owner · Produtos digitais · Agilidade</p></div>
+    <div class="top"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div><p class="role">Product Owner · Produtos digitais · Agilidade · IA aplicada</p></div>
     <h1 class="name"><span class="w1">Gabriel</span> <span class="w2">Cardoso</span></h1>
     <div class="bot"><p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran.</p><div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a><a href="https://wa.me/5567992014551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></a></div></div></div>
   </div>
@@ -368,6 +382,12 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
     </ol>
   </div>
   </div>
+</div></section>
+
+<section id="ia" class="ia"><div class="w">
+  <div class="head"><div><div class="kick">IA aplicada</div><h2>IA no meu dia a dia de produto</h2></div><p>Uso IA generativa para ganhar velocidade e qualidade: crio agentes e automações que apoiam as análises do time.</p></div>
+  <div class="aig"><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h3>Análise de requisitos</h3><p>Agentes de IA que analisam requisitos e me ajudam a refinar demandas antes de chegarem ao time.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Análise de dados</h3><p>Agentes que exploram dados e indicadores para apoiar decisões de produto com mais rapidez.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></span><h3>Análise de código</h3><p>Agentes que leem o código para entender regras de negócio e impactos de mudanças junto com a engenharia.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><h3>Automações com IA</h3><p>Automações que eliminam tarefas repetitivas do dia a dia de produto, combinando IA e Power Automate.</p></div></div>
+  <div class="ait"><span>Ferramentas</span><b>Claude</b><b>ChatGPT</b><b>Copilot</b><b>Google Gemini</b><b>NotebookLM</b><b>Power Automate</b></div>
 </div></section>
 
 <section id="produtos" class="prod"><div class="w">
@@ -474,7 +494,7 @@ const D = {
     {g: 'Agro2Business', t: 'AgroVagas', r: ['Candidatos e empresas'], web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
   ],
   exp: [
-    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate) e valido protótipos no Figma.'},
+    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate), valido protótipos no Figma e crio agentes de IA para análise de requisitos, de dados e de código.'},
     {when: 'nov. 2023 a mai. 2025', t: 'Product Owner Pleno', org: 'Marketplace Agro2Business.com · Remoto', d: 'Promovido a Pleno: além do time técnico, passei a gerir o time comercial com métodos ágeis e growth hacking, analisei dados com Power BI e Google Analytics, apoiei decisões de produto e de negócio, captação de investimentos e relatórios ao CEO e investidores, e selecionei e supervisionei estagiários.'},
     {when: 'dez. 2020 a nov. 2023', t: 'Product Owner Júnior', org: 'Marketplace Agro2Business.com · Remoto', d: 'Comecei como PO liderando produtos digitais: backlog e cerimônias com Scrum e Kanban (ZenHub, GitLab, Trello, Space), melhoria contínua com feedback de usuários, SEO e mídia paga. Também atuei no desenvolvimento full stack com Ruby on Rails e JavaScript, Docker, Git, testes com BDD e RSpec e integrações com gateways de pagamento.'},
     {when: 'out. 2020 a fev. 2021', t: 'Analista de Sistemas (estágio)', org: 'Alvorada Produtos Agropecuários', d: 'Monitoramento de servidores Windows Server, permissões de usuários, suporte remoto, VPNs, documentação de processos e automações internas.'},
@@ -670,7 +690,7 @@ ext();
   addEventListener('scroll', onS, {passive: true}); onS(); }
 $('proj').addEventListener('pointermove', e => { const c = e.target.closest('.card'); if (!c) return; const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-  const els = document.querySelectorAll('section .head, .about > *, .how li, #proj .card, .rows .r, .panel, .cert div, .clist li, .sg, .car, .repo, .cbox, .b-stat');
+  const els = document.querySelectorAll('section .head, .about > *, .how li, #proj .card, .rows .r, .aic, .panel, .cert div, .clist li, .sg, .car, .repo, .cbox, .b-stat');
   const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {rootMargin: '0px 0px -8% 0px'});
   els.forEach(el => { const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0; el.style.transitionDelay = (sib % 4) * 70 + 'ms'; el.classList.add('rv'); io.observe(el); });
   const cnt = el => { const t = el.textContent, m = t.match(/^(\d+)(.*)$/); if (!m) return; const n = +m[1], suf = m[2]; let st = null; const f = ts => { st ??= ts; const k = Math.min(1, (ts - st) / 1100); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + suf; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
