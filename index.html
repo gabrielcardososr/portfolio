@@ -28,8 +28,8 @@ h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
 h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
 p{margin:0 0 12px}
 .w{max-width:1200px;margin:0 auto;padding-inline:max(4vw,16px)}
-section{padding-block:clamp(56px,8vw,112px)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+section{padding-block:clamp(40px,5vw,72px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
 .head p{color:var(--mute);max-width:46ch;margin:0}
 .kick{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--acc);margin-bottom:14px}
 .kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
@@ -48,7 +48,7 @@ nav .cta{flex:none;text-decoration:none;background:var(--acc);color:#fff;font-we
 @media(max-width:640px){nav .cta{display:none}}
 
 /* hero bento */
-.hero{padding-top:100px;padding-bottom:40px}
+.hero{padding-top:92px;padding-bottom:20px}
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
 .b{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,2.6vw,32px);position:relative;overflow:hidden}
 .b-main{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:end;min-height:400px}
@@ -287,7 +287,46 @@ blockquote{justify-content:flex-start}
 footer{padding:28px 0 40px;color:var(--mute);font-size:14px}
 footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){.fan .sc{transition:none}html{scroll-behavior:auto}.marq .row{animation:none}.btn,.card,.vis img{transition:none}}
+
+/* round 3: hero, effects */
+.b-main{display:flex;flex-direction:column;align-items:stretch;gap:clamp(18px,2.4vw,30px);min-height:0;isolation:isolate}
+.b-main .top{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.b-main h1.name{font-size:clamp(30px,10.2vw,128px);white-space:nowrap;letter-spacing:-.05em;line-height:.95;padding-bottom:.04em}
+.b-main h1.name span{display:inline-block}
+.b-main h1.name .w1{color:var(--ink)}
+.b-main .bot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.b-main .bot .lead{margin:0;max-width:58ch}
+@media(max-width:900px){.b-main .bot{grid-template-columns:1fr}}
+.b-main::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;right:-160px;top:-220px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc) 22%,transparent),transparent 65%);animation:glow 12s ease-in-out infinite alternate;pointer-events:none}
+@keyframes glow{to{transform:translate(-120px,80px) scale(1.15)}}
+.b-main h1.name span{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.b-main h1.name .w2{animation-delay:.12s}
+.b-main .top,.b-main .bot{animation:fade .9s .25s ease both}
+@keyframes rise{from{transform:translateY(40%);opacity:0;filter:blur(6px)}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--acc),#8fa2ff);z-index:20;pointer-events:none}
+nav{transition:box-shadow .3s,background .3s}
+nav.sc{box-shadow:0 12px 40px rgba(0,0,0,.14)}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.card{position:relative}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(143,162,255,.14),transparent 45%)}
+.card:hover::after{opacity:1}
+.b-stat,.how li,.cert div,.panel,.repo,blockquote{transition:transform .3s ease,box-shadow .3s ease,border-color .3s}
+.b-stat:hover,.how li:hover,.cert div:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
+.repo:hover{box-shadow:0 14px 34px rgba(59,91,253,.12)}
+.btn{position:relative;overflow:hidden}
+.btn.p::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-100%);transition:transform .6s ease}
+.btn.p:hover::after{transform:translateX(100%)}
+.quotes{cursor:grab}
+.quotes.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.quotes.drag *{pointer-events:none}
+.status i{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(34,197,94,.08)}}
+@media(prefers-reduced-motion:reduce){.b-main::before,.b-main h1.name span,.b-main .top,.b-main .bot,.status i{animation:none}.js .rv{opacity:1;transform:none;transition:none}.card::after,.btn.p::after{display:none}}
+footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}footer .w a{margin-left:0}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <nav aria-label="Principal">
@@ -297,16 +336,12 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <a class="cta" href="#contato">Contato</a>
 </nav>
 
+<div class="prog" id="prog" aria-hidden="true"></div>
 <header class="hero" id="topo"><div class="w bento">
   <div class="b b-main">
-    <div class="hl"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div>
-      <h1>Gabriel<br><span>Cardoso</span></h1>
-    </div>
-    <div class="hr">
-      <p class="role">Product Owner · Produtos digitais · Agilidade</p>
-      <p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran.</p>
-      <div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a></div></div>
-    </div>
+    <div class="top"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div><p class="role">Product Owner · Produtos digitais · Agilidade</p></div>
+    <h1 class="name"><span class="w1">Gabriel</span> <span class="w2">Cardoso</span></h1>
+    <div class="bot"><p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran.</p><div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a><a href="https://wa.me/5567992014551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></a></div></div></div>
   </div>
   <div class="b b-stat dark"><strong>11</strong><span>produtos digitais no portfólio</span></div>
   <div class="b b-stat"><strong id="ncourses"></strong><span>cursos e certificações</span></div>
@@ -394,8 +429,10 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="acts">
       <a class="btn" href="mailto:gabrielcardosotg11@gmail.com">Enviar e-mail <span>→</span></a>
       <button class="btn o" type="button" id="copy">Copiar e-mail <span id="copyok">⧉</span></button>
+      <a class="btn o" href="https://wa.me/5567992014551">WhatsApp: (67) 99201-4551 <span>↗</span></a>
       <a class="btn o" href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn <span>↗</span></a>
       <a class="btn o" href="https://github.com/gabrielcardososr">GitHub <span>↗</span></a>
+      <a class="btn o" href="Curriculo-Gabriel-Cardoso.pdf" download>Baixar currículo (PDF) <span>↓</span></a>
       <div class="mail">gabrielcardosotg11@gmail.com</div>
     </div>
   </div>
@@ -407,7 +444,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <footer><button type="button" id="lbp" aria-label="Imagem anterior">←</button><span id="lbn"></span><button type="button" id="lbnx" aria-label="Próxima imagem">→</button></footer>
 </div>
 
-<footer><div class="w"><span>© <span id="yr"></span> Gabriel Cardoso</span><span>Campo Grande, MS<a href="curriculo.html">Currículo</a><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn</a><a href="https://github.com/gabrielcardososr">GitHub</a></span></div></footer>
+<footer><div class="w"><span>© <span id="yr"></span> Gabriel Cardoso</span><span>Campo Grande, MS<a href="curriculo.html">Currículo</a><a href="https://wa.me/5567992014551">WhatsApp</a><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn</a><a href="https://github.com/gabrielcardososr">GitHub</a></span></div></footer>
 
 <script>
 {
@@ -424,14 +461,14 @@ const D = {
     ['Tecnologia e dados', ['SQL', 'Banco de dados', 'Análise de dados', 'Habilidades analíticas', 'Python', 'Tecnologia da informação']]
   ],
   proj: [
-    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', r: ['Backlog e releases', 'Integrações com APIs', 'Funcionalidades'], imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', feat: 1, d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
+    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', r: ['Backlog e releases', 'Integrações com APIs', 'Funcionalidades'], imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
     {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', r: ['Migração do legado', 'Roadmap', 'Integrações'], web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
     {g: 'Detran-MS', t: 'Agente Digital MS', r: ['Ideação com a Fiscalização', 'Requisitos', 'Backlog'], imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
     {g: 'Detran-MS', t: 'Vistoria Veicular', r: ['Fluxos', 'Requisitos', 'Alinhamento com o negócio'], imgs: ['vistoria-1','vistoria-2'], when: 'nov. 2024 a hoje', v: 'phone', c: '#22c55e', bg: '#0c2f2b', d: 'App que digitaliza a vistoria de veículos, com fluxos e requisitos alinhados às áreas de negócio.'},
     {g: 'Detran-MS', t: 'Totem de Autoatendimento', r: ['Sustentação', 'Integrações'], imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e integrações com a base do Detran para o novo totem.'},
     {g: 'Inovvati', t: 'Portal Carreiras', r: ['Requisitos', 'Experiência de candidatos e RH'], web: 'carreiras-web', imgs: ['carreiras-web','carreiras-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#a855f7', bg: '#241536', d: 'Plataforma de vagas e candidaturas, pensada para candidatos e recrutadores, com RH e tecnologia.'},
     {g: 'Inovvati', t: 'Site institucional', r: ['Reformulação', 'Comunicação das soluções'], web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
-    {g: 'Agro2Business', t: 'Marketplace Agro2Business', r: ['Pagamentos e logística', 'Escala da operação', 'Growth'], web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
+    {g: 'Agro2Business', t: 'Marketplace Agro2Business', r: ['Pagamentos e logística', 'Escala da operação', 'Growth'], web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', feat: 1, d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
     {g: 'Agro2Business', t: 'Leilão Reverso', r: ['Regras de negócio', 'Funcionalidades', 'Fluxos'], web: 'leilao-web', imgs: ['leilao-web','leilao-1'], when: 'dez. 2020 a abr. 2025', v: 'web', c: '#f59e0b', bg: '#2e220a', d: 'Modelo de negociação competitiva entre compradores e fornecedores: regras, funcionalidades e fluxos.'},
     {g: 'Agro2Business', t: 'AgroNews', r: ['Categorias de conteúdo', 'Experiência do leitor'], web: 'agronews-web', imgs: ['agronews-web','agronews-1'], when: 'dez. 2020 a mar. 2025', v: 'web', c: '#84cc16', bg: '#1a2410', d: 'Portal de notícias do agronegócio, das categorias de conteúdo à experiência do leitor.'},
     {g: 'Agro2Business', t: 'AgroVagas', r: ['Candidatos e empresas'], web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
@@ -617,6 +654,28 @@ $('yr').textContent = new Date().getFullYear();
 const nav = document.querySelector('nav');
 $('menu').addEventListener('click', () => { const o = nav.classList.toggle('open'); $('menu').setAttribute('aria-expanded', o); $('menu').textContent = o ? 'Fechar' : 'Menu'; });
 $('navlinks').addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); $('menu').setAttribute('aria-expanded', false); $('menu').textContent = 'Menu'; } });
+
+// round 3: drag carousel, new tabs, effects
+{ let d = null, endT = 0;
+  qs.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('button')) return; d = {x: e.clientX, s: qs.scrollLeft, m: false}; });
+  addEventListener('pointermove', e => { if (!d) return; const dx = e.clientX - d.x; if (!d.m && Math.abs(dx) > 5) { d.m = true; qs.classList.add('drag'); } if (d.m) { qs.scrollLeft = d.s - dx; e.preventDefault(); } });
+  addEventListener('pointerup', e => { if (!d) return; const m = d.m, dx = e.clientX - d.x; d = null; if (!m) return; endT = Date.now(); qs.classList.remove('drag'); const l = cards(), i = cur2(); qs.scrollTo({left: l[i].offsetLeft - qs.offsetLeft, behavior: 'smooth'}); });
+  qs.addEventListener('click', e => { if (Date.now() - endT < 80) { e.preventDefault(); e.stopPropagation(); } }, true);
+  qs.addEventListener('dragstart', e => e.preventDefault());
+}
+const ext = () => document.querySelectorAll('a[href]').forEach(a => { const h = a.getAttribute('href'); if (/^https?:/.test(h) || /\.(html|pdf)$/.test(h)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; } });
+ext();
+{ const pr = $('prog');
+  const onS = () => { const h = document.documentElement; const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight); pr.style.transform = `scaleX(${p})`; nav.classList.toggle('sc', h.scrollTop > 20); };
+  addEventListener('scroll', onS, {passive: true}); onS(); }
+$('proj').addEventListener('pointermove', e => { const c = e.target.closest('.card'); if (!c) return; const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  const els = document.querySelectorAll('section .head, .about > *, .how li, #proj .card, .rows .r, .panel, .cert div, .clist li, .sg, .car, .repo, .cbox, .b-stat');
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {rootMargin: '0px 0px -8% 0px'});
+  els.forEach(el => { const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0; el.style.transitionDelay = (sib % 4) * 70 + 'ms'; el.classList.add('rv'); io.observe(el); });
+  const cnt = el => { const t = el.textContent, m = t.match(/^(\d+)(.*)$/); if (!m) return; const n = +m[1], suf = m[2]; let st = null; const f = ts => { st ??= ts; const k = Math.min(1, (ts - st) / 1100); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + suf; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+  document.querySelectorAll('.b-stat strong').forEach(cnt);
+}
 }
 </script>
 </body>
