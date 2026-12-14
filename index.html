@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriel Cardoso</title>
+<meta name="description" content="Gabriel Cardoso, Product Owner Pleno. Produtos digitais do Detran-MS, marketplace no agronegócio, metodologias ágeis e 9+ anos em tecnologia.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gabriel Cardoso · Product Owner">
+<meta property="og:description" content="Produtos digitais do Detran-MS e do agronegócio, recomendações, cursos e currículo.">
+<meta property="og:image" content="foto-perfil.jpg">
+<meta name="theme-color" content="#3b5bfd">
+<link rel="icon" href="foto-perfil.jpg">
 <meta name="claude:search" content="Portfólio pessoal moderno de um Product Owner, em página única com grid em blocos, foto de perfil e imagens reais das telas de cada projeto. Mostra apresentação, competências por área, produtos filtráveis por cliente, trajetória completa, formação acadêmica, dezenas de cursos filtráveis por categoria, recomendações em carrossel e contato. Fundo claro com cartões, faixa escura e destaque em azul cobalto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -28,7 +35,7 @@ section{padding-block:clamp(56px,8vw,112px)}
 .kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
 
 /* nav */
-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:10;width:min(860px,calc(100% - 24px));
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:10;width:min(900px,calc(100% - 24px));
 display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:light-dark(rgba(255,255,255,.8),rgba(22,22,26,.8));
 backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.08)}
 nav .logo img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
@@ -46,7 +53,7 @@ nav .cta{flex:none;text-decoration:none;background:var(--acc);color:#fff;font-we
 .b{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,2.6vw,32px);position:relative;overflow:hidden}
 .b-main{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:end;min-height:400px}
 .b-main .hl{display:flex;flex-direction:column;justify-content:space-between;gap:40px;height:100%}
-.b-main h1{font-size:clamp(58px,10.4vw,156px);font-weight:800;letter-spacing:-.05em;line-height:.88}
+.b-main h1{font-size:clamp(58px,9vw,136px);font-weight:800;letter-spacing:-.05em;line-height:.88}
 .b-main .role{margin:0;font:700 13px/1.4 "Plus Jakarta Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
 .b-main .hr{display:flex;flex-direction:column;gap:22px;padding-bottom:6px}
 .b-main .hr .lead{margin:0}
@@ -172,6 +179,40 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .kiosk div i{border-radius:4px;background:var(--c)}
 .kiosk span{display:block;height:8px;width:50%;margin:4px auto 0;border-radius:4px;background:#3a3a44}
 
+/* round 1 additions */
+.soc{display:flex;gap:8px;align-items:center}
+.soc a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
+.soc a:hover{background:var(--ink);color:var(--bg)}
+.soc svg{width:20px;height:20px;fill:currentColor}
+.how{padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;counter-reset:st}
+.how li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;counter-increment:st}
+.how li::before{content:"0" counter(st);display:block;font:800 13px "Plus Jakarta Sans",sans-serif;color:var(--acc);margin-bottom:10px;letter-spacing:.06em}
+.how b{display:block;font:700 18px/1.2 "Plus Jakarta Sans",sans-serif;margin-bottom:6px}
+.how span{color:var(--mute);font-size:15px;line-height:1.5;display:block}
+.how-t{font:700 14px Inter,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin:0 0 14px}
+@media(max-width:560px){.how{grid-template-columns:1fr}}
+.grid{grid-auto-flow:dense}
+.roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+.roles span{font-size:12.5px;font-weight:600;color:#c9cbd1;border:1px solid #2f2f37;border-radius:999px;padding:4px 10px}
+.cert{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin-bottom:28px}
+.cert div{background:var(--dark);color:var(--on);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:2px}
+.cert b{font:700 15.5px/1.3 "Plus Jakarta Sans",sans-serif}
+.cert span{font-size:13.5px;color:#a0a3ab}
+.sub-t{font:700 18px "Plus Jakarta Sans",sans-serif;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.sub-t .ic{color:var(--acc)}
+.chips .more-sk{cursor:pointer;background:transparent;border:1px dashed var(--line);color:var(--acc);font:600 15px Inter,sans-serif;padding:10px 16px;border-radius:999px}
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.repo{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;transition:transform .25s ease,border-color .25s}
+.repo:hover{transform:translateY(-4px);border-color:var(--acc)}
+.repo .top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mute);font-size:13.5px}
+.repo h3{font-size:18px}
+.repo p{color:var(--mute);font-size:15px;margin:0}
+.repo .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.repo .tags span{font-size:12.5px;font-weight:600;background:var(--acc2);color:var(--acc);border-radius:999px;padding:4px 10px}
+.menu{display:none;flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14.5px Inter,sans-serif;cursor:pointer;margin-left:auto}
+@media(max-width:900px){nav .links{display:none}nav .menu{display:block}nav.open{border-radius:26px;flex-wrap:wrap}nav.open .links{display:flex;flex-direction:column;flex-basis:100%;order:3;padding:6px 4px 8px}nav.open .links a{padding:12px 14px;color:var(--ink)}}
+footer .w a{color:var(--mute);text-decoration:none;margin-left:16px}footer .w a:hover{color:var(--ink)}
+
 /* journey */
 .rows{border-top:1px solid var(--line)}
 .r{display:grid;grid-template-columns:180px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
@@ -194,6 +235,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .acad{margin-bottom:28px}
 .cmore{display:flex;justify-content:center;margin-top:20px}
 .ctabs button{border-color:var(--line);color:var(--mute)}
+@media(max-width:640px){.ctabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.ctabs button{flex:none}.list li{flex-direction:column;gap:4px}.list li small{order:-1;text-align:left;align-self:flex-start}}
 .ctabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .clist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
 .clist li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
@@ -250,7 +292,8 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <body>
 <nav aria-label="Principal">
   <a class="logo" href="#topo" aria-label="Início"><img src="foto-perfil.jpg" alt="Gabriel Cardoso"></a>
-  <div class="links"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#trajetoria">Trajetória</a><a href="#cursos">Cursos</a><a href="#recomendacoes">Recomendações</a><a href="#habilidades">Habilidades</a><a href="curriculo.html">Currículo</a></div>
+  <div class="links" id="navlinks"><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#trajetoria">Trajetória</a><a href="#cursos">Cursos</a><a href="#recomendacoes">Recomendações</a><a href="#codigo">Código</a><a href="curriculo.html">Currículo</a></div>
+  <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
   <a class="cta" href="#contato">Contato</a>
 </nav>
 
@@ -262,7 +305,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="hr">
       <p class="role">Product Owner · Produtos digitais · Agilidade</p>
       <p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran.</p>
-      <div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><a class="btn" href="#contato">Fale comigo</a></div>
+      <div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a></div></div>
     </div>
   </div>
   <div class="b b-stat dark"><strong>11</strong><span>produtos digitais no portfólio</span></div>
@@ -273,12 +316,22 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <div class="marq" aria-hidden="true"><div class="row" id="marq"></div></div>
 
-<section id="sobre"><div class="w">
+<section id="sobre"><div class="w about">
   <div class="txt">
     <div class="kick">Sobre mim</div>
     <p class="big">Sou Product Owner com formação em Sistemas de Informação e passagem por suporte, infraestrutura e desenvolvimento, o que me ajuda a unir visão técnica e de negócio.</p>
     <p>Hoje, como PO Pleno na Inovvati Tecnologia, cuido dos serviços digitais do Detran-MS (Portal e App Meu Detran) e de apps internos como Agente Digital MS e Vistoria: conduzo o time ágil, priorizo o backlog, garanto integrações com APIs e acompanho métricas para evoluir os produtos com foco no cidadão.</p>
     <p>Antes, fui PO por quase cinco anos no Marketplace Agro2Business, de Júnior a Pleno, liderando também o time comercial e atuando no desenvolvimento full stack. Comecei em TI em 2017, com suporte técnico, redes e servidores, inclusive na central de dados do Exército. Sou MBA em Metodologias Ágeis e em Gestão de Projetos, e estou cursando o MBA em Inteligência Artificial para Negócios.</p>
+  </div>
+  <div>
+    <p class="how-t">Como eu trabalho</p>
+    <ol class="how">
+      <li><b>Descoberta</b><span>Entendo o problema com usuários e áreas de negócio e valido protótipos no Figma antes de construir.</span></li>
+      <li><b>Priorização</b><span>Transformo demandas em backlog priorizado e roadmap, com critérios claros, no Azure DevOps.</span></li>
+      <li><b>Entrega</b><span>Conduzo o time ágil (Daily, Planning e Refinamentos) e garanto as integrações com APIs e bases de dados.</span></li>
+      <li><b>Medição</b><span>Acompanho métricas no Power BI e no Google Analytics para decidir os próximos passos.</span></li>
+    </ol>
+  </div>
   </div>
 </div></section>
 
@@ -299,6 +352,16 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="cursos" style="padding-top:0"><div class="w">
   <div class="head"><div><div class="kick">Formação</div><h2>Cursos e certificações</h2></div><p>Formação acadêmica e todos os cursos do meu LinkedIn, organizados por área.</p></div>
   <div class="panel acad"><h3 class="ih"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Formação acadêmica</h3><ul class="list" id="acad"></ul></div>
+  <h3 class="sub-t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg>Certificações em destaque</h3>
+  <div class="cert">
+    <div><b>Scrum Foundation Professional Certificate (SFPC)</b><span>Certiprof · 2023</span></div>
+    <div><b>Scrum Fundamentals Certified (SFC)</b><span>SCRUMstudy · 2023</span></div>
+    <div><b>Lean Seis Sigma Yellow Belt</b><span>FM2S · 2025</span></div>
+    <div><b>Google IT Support Professional Certificate</b><span>Google · 2020</span></div>
+    <div><b>IA Aplicada à Gestão de Produtos Digitais</b><span>PM3 · 2026</span></div>
+    <div><b>Liderança de Alta Performance</b><span>Universidade de São Paulo · 2026</span></div>
+  </div>
+  <h3 class="sub-t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>Todos os cursos</h3>
   <div class="tabs ctabs" role="group" aria-label="Filtrar cursos por área" id="ctabs"></div>
   <ul class="clist" id="clist"></ul>
   <div class="cmore"><button type="button" class="btn" id="cmore" aria-controls="clist" aria-expanded="false"></button></div>
@@ -316,6 +379,11 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="sgrid" id="skills"></div>
 </div></section>
 
+<section id="codigo" style="padding-top:0"><div class="w">
+  <div class="head"><div><div class="kick">Código</div><h2>Projetos no GitHub</h2></div><p>Trabalhos da graduação em Sistemas de Informação: testes, dados, IA e desenvolvimento web. <a href="https://github.com/gabrielcardososr">Ver todos no GitHub ↗</a></p></div>
+  <div class="repos"><a class="repo" href="https://github.com/gabrielcardososr/TCC-Testes-Automatizados-Na-Agro2Business-Utilizando-RSpec-Capybara-e-Page-Objects"><div class="top"><span>2023</span><span aria-hidden="true">↗</span></div><h3>TCC: testes automatizados na Agro2Business</h3><p>BDD com Gherkin, RSpec, Capybara e Page Objects nos fluxos críticos de um marketplace real.</p><div class="tags"><span>Ruby</span><span>RSpec</span><span>BDD</span></div></a><a class="repo" href="https://github.com/gabrielcardososr/Analise-de-Dados-Violencia-Contra-a-Mulher-Business-Intelligence-SIAD"><div class="top"><span>2023</span><span aria-hidden="true">↗</span></div><h3>BI: violência contra a mulher no Brasil</h3><p>ETL em Python, PostgreSQL e dashboards no Apache Superset com dados públicos.</p><div class="tags"><span>Python</span><span>PostgreSQL</span><span>Superset</span></div></a><a class="repo" href="https://github.com/gabrielcardososr/Chatbot-Instrumentos-Musicais-Rede-Neural-Telegram"><div class="top"><span>2022</span><span aria-hidden="true">↗</span></div><h3>Chatbot que reconhece instrumentos</h3><p>Visão computacional com redes neurais pré-treinadas do PyTorch, num bot do Telegram.</p><div class="tags"><span>PyTorch</span><span>Visão computacional</span></div></a><a class="repo" href="https://github.com/gabrielcardososr/Chatbot-Pizzaria-Telegram-Inteligencia-Artificial"><div class="top"><span>2022</span><span aria-hidden="true">↗</span></div><h3>Chatbot de pizzaria com KNN</h3><p>Classificação de intenções com KNN e Sentence Transformers, integrada ao Telegram.</p><div class="tags"><span>Python</span><span>NLP</span><span>scikit-learn</span></div></a><a class="repo" href="https://github.com/gabrielcardososr/Aplicacao-Web-Masterer"><div class="top"><span>2022</span><span aria-hidden="true">↗</span></div><h3>Masterer</h3><p>Aplicação web em Laravel com cadastro, carrinho de compras e área administrativa, em Docker.</p><div class="tags"><span>PHP</span><span>Laravel</span><span>Docker</span></div></a><a class="repo" href="https://github.com/gabrielcardososr/Zoologico-Orientado-Objetos-Java"><div class="top"><span>2021</span><span aria-hidden="true">↗</span></div><h3>Zoológico orientado a objetos</h3><p>Sistema em Java com herança, polimorfismo e documentação UML completa.</p><div class="tags"><span>Java</span><span>POO</span><span>UML</span></div></a></div>
+</div></section>
+
 <section id="contato" class="contact"><div class="w">
   <div class="cbox">
     <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="#fff" stroke-width="2"/><circle cx="50" cy="50" r="30" fill="none" stroke="#fff" stroke-width="2"/><circle cx="50" cy="50" r="12" fill="#fff"/></svg>
@@ -327,6 +395,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a class="btn" href="mailto:gabrielcardosotg11@gmail.com">Enviar e-mail <span>→</span></a>
       <button class="btn o" type="button" id="copy">Copiar e-mail <span id="copyok">⧉</span></button>
       <a class="btn o" href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn <span>↗</span></a>
+      <a class="btn o" href="https://github.com/gabrielcardososr">GitHub <span>↗</span></a>
       <div class="mail">gabrielcardosotg11@gmail.com</div>
     </div>
   </div>
@@ -338,7 +407,7 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <footer><button type="button" id="lbp" aria-label="Imagem anterior">←</button><span id="lbn"></span><button type="button" id="lbnx" aria-label="Próxima imagem">→</button></footer>
 </div>
 
-<footer><div class="w"><span>© <span id="yr"></span> Gabriel Cardoso</span><span>Campo Grande, Mato Grosso do Sul</span></div></footer>
+<footer><div class="w"><span>© <span id="yr"></span> Gabriel Cardoso</span><span>Campo Grande, MS<a href="curriculo.html">Currículo</a><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn</a><a href="https://github.com/gabrielcardososr">GitHub</a></span></div></footer>
 
 <script>
 {
@@ -355,17 +424,17 @@ const D = {
     ['Tecnologia e dados', ['SQL', 'Banco de dados', 'Análise de dados', 'Habilidades analíticas', 'Python', 'Tecnologia da informação']]
   ],
   proj: [
-    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', feat: 1, d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
-    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
-    {g: 'Detran-MS', t: 'Agente Digital MS', imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
-    {g: 'Detran-MS', t: 'Vistoria Veicular', imgs: ['vistoria-1','vistoria-2'], when: 'nov. 2024 a hoje', v: 'phone', c: '#22c55e', bg: '#0c2f2b', d: 'App que digitaliza a vistoria de veículos, com fluxos e requisitos alinhados às áreas de negócio.'},
-    {g: 'Detran-MS', t: 'Totem de Autoatendimento', imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e integrações com a base do Detran para o novo totem.'},
-    {g: 'Inovvati', t: 'Portal Carreiras', web: 'carreiras-web', imgs: ['carreiras-web','carreiras-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#a855f7', bg: '#241536', d: 'Plataforma de vagas e candidaturas, pensada para candidatos e recrutadores, com RH e tecnologia.'},
-    {g: 'Inovvati', t: 'Site institucional', web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
-    {g: 'Agro2Business', t: 'Marketplace Agro2Business', web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', feat: 1, d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
-    {g: 'Agro2Business', t: 'Leilão Reverso', web: 'leilao-web', imgs: ['leilao-web','leilao-1'], when: 'dez. 2020 a abr. 2025', v: 'web', c: '#f59e0b', bg: '#2e220a', d: 'Modelo de negociação competitiva entre compradores e fornecedores: regras, funcionalidades e fluxos.'},
-    {g: 'Agro2Business', t: 'AgroNews', web: 'agronews-web', imgs: ['agronews-web','agronews-1'], when: 'dez. 2020 a mar. 2025', v: 'web', c: '#84cc16', bg: '#1a2410', d: 'Portal de notícias do agronegócio, das categorias de conteúdo à experiência do leitor.'},
-    {g: 'Agro2Business', t: 'AgroVagas', web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
+    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', r: ['Backlog e releases', 'Integrações com APIs', 'Funcionalidades'], imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', feat: 1, d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
+    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', r: ['Migração do legado', 'Roadmap', 'Integrações'], web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
+    {g: 'Detran-MS', t: 'Agente Digital MS', r: ['Ideação com a Fiscalização', 'Requisitos', 'Backlog'], imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
+    {g: 'Detran-MS', t: 'Vistoria Veicular', r: ['Fluxos', 'Requisitos', 'Alinhamento com o negócio'], imgs: ['vistoria-1','vistoria-2'], when: 'nov. 2024 a hoje', v: 'phone', c: '#22c55e', bg: '#0c2f2b', d: 'App que digitaliza a vistoria de veículos, com fluxos e requisitos alinhados às áreas de negócio.'},
+    {g: 'Detran-MS', t: 'Totem de Autoatendimento', r: ['Sustentação', 'Integrações'], imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e integrações com a base do Detran para o novo totem.'},
+    {g: 'Inovvati', t: 'Portal Carreiras', r: ['Requisitos', 'Experiência de candidatos e RH'], web: 'carreiras-web', imgs: ['carreiras-web','carreiras-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#a855f7', bg: '#241536', d: 'Plataforma de vagas e candidaturas, pensada para candidatos e recrutadores, com RH e tecnologia.'},
+    {g: 'Inovvati', t: 'Site institucional', r: ['Reformulação', 'Comunicação das soluções'], web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
+    {g: 'Agro2Business', t: 'Marketplace Agro2Business', r: ['Pagamentos e logística', 'Escala da operação', 'Growth'], web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
+    {g: 'Agro2Business', t: 'Leilão Reverso', r: ['Regras de negócio', 'Funcionalidades', 'Fluxos'], web: 'leilao-web', imgs: ['leilao-web','leilao-1'], when: 'dez. 2020 a abr. 2025', v: 'web', c: '#f59e0b', bg: '#2e220a', d: 'Modelo de negociação competitiva entre compradores e fornecedores: regras, funcionalidades e fluxos.'},
+    {g: 'Agro2Business', t: 'AgroNews', r: ['Categorias de conteúdo', 'Experiência do leitor'], web: 'agronews-web', imgs: ['agronews-web','agronews-1'], when: 'dez. 2020 a mar. 2025', v: 'web', c: '#84cc16', bg: '#1a2410', d: 'Portal de notícias do agronegócio, das categorias de conteúdo à experiência do leitor.'},
+    {g: 'Agro2Business', t: 'AgroVagas', r: ['Candidatos e empresas'], web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
   ],
   exp: [
     {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate) e valido protótipos no Figma.'},
@@ -458,7 +527,9 @@ const ini = n => n.split(' ').filter(Boolean).map(w => w[0]).filter((_, i, a) =>
 
 const m = D.marq.map(x => `<span>${esc(x)}</span>`).join('');
 $('marq').innerHTML = m + m;
-$('skills').innerHTML = D.skills.map(([g, l]) => `<div class="sg panel"><h4>${esc(g)}</h4><div class="chips">${l.map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+const SK = 7;
+$('skills').innerHTML = D.skills.map(([g, l], i) => `<div class="sg panel"><h4>${esc(g)}</h4><div class="chips" id="sk${i}">${l.slice(0, SK).map(x => `<span>${esc(x)}</span>`).join('')}${l.length > SK ? `<button type="button" class="more-sk" data-i="${i}" aria-expanded="false">+${l.length - SK} mais</button>` : ''}</div></div>`).join('');
+$('skills').addEventListener('click', e => { const b = e.target.closest('.more-sk'); if (!b) return; const l = D.skills[b.dataset.i][1]; b.insertAdjacentHTML('beforebegin', l.slice(SK).map(x => `<span>${esc(x)}</span>`).join('')); b.remove(); });
 
 const vis = p => {
   if (p.imgs) {
@@ -482,7 +553,7 @@ const draw = () => {
   $('tabs').innerHTML = groups.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${g === cur}">${ic(GI[g])}${esc(g)}</button>`).join('');
   $('proj').innerHTML = D.proj.filter(p => cur === 'Todos' || p.g === cur).map(p =>
     `<article class="card${p.feat && cur === 'Todos' ? ' feat' : ''}"><div class="vis" style="background:${esc(p.bg)};--c:${esc(p.c)}">${vis(p)}</div>
-     <div class="body"><div class="meta"><b>${esc(p.g)}</b><span>${esc(p.when)}</span></div><div class="ttl"><span class="badge" style="--c:${esc(p.c)}">${ic(PI[p.t])}</span><h3>${esc(p.t)}</h3></div><p>${esc(p.d)}</p></div></article>`).join('');
+     <div class="body"><div class="meta"><b>${esc(p.g)}</b><span>${esc(p.when)}</span></div><div class="ttl"><span class="badge" style="--c:${esc(p.c)}">${ic(PI[p.t])}</span><h3>${esc(p.t)}</h3></div><p>${esc(p.d)}</p>${p.r ? `<div class="roles" aria-label="Meu papel">${p.r.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}</div></article>`).join('');
 };
 $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cur = b.dataset.g; draw(); } });
 draw();
@@ -543,6 +614,9 @@ lb.addEventListener('click', e => { if (e.target === lb || e.target.parentElemen
 document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') lbClose(); if (e.key === 'ArrowLeft') lbGo(-1); if (e.key === 'ArrowRight') lbGo(1); });
 { const n = new Date(), y = n.getFullYear() - 2017 - (n.getMonth() < 7 ? 1 : 0); $('yrs').textContent = y + '+'; }
 $('yr').textContent = new Date().getFullYear();
+const nav = document.querySelector('nav');
+$('menu').addEventListener('click', () => { const o = nav.classList.toggle('open'); $('menu').setAttribute('aria-expanded', o); $('menu').textContent = o ? 'Fechar' : 'Menu'; });
+$('navlinks').addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); $('menu').setAttribute('aria-expanded', false); $('menu').textContent = 'Menu'; } });
 }
 </script>
 </body>
