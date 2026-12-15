@@ -16,7 +16,7 @@ body{margin:0;background:#eceae5;color:#111;font:15px/1.55 Arial,Helvetica,sans-
 main{max-width:820px;margin:28px auto;background:#fff;padding:48px 56px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 h1{font-size:28px;margin:0 0 2px}
 .title{font-size:17px;font-weight:bold;margin:0 0 8px}
-.contact{margin:0;font-size:14px}
+.contact{margin:0 0 2px;font-size:14px;display:flex;flex-wrap:wrap;column-gap:0;row-gap:2px}.contact span{white-space:nowrap}.contact span+span::before{content:"|";margin:0 10px;color:#999}.contact b{font-weight:bold}
 h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;border-bottom:1.5px solid #111;padding-bottom:3px;margin:26px 0 10px}
 h3{font-size:15px;margin:0}
 .job{margin:0 0 14px}
@@ -28,7 +28,7 @@ a{color:#1a3fd8;text-decoration:none}a:hover{text-decoration:underline}.pfl{marg
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s}
 .toast.on{opacity:1}
 @media(max-width:700px){main{margin:0;padding:28px 20px;box-shadow:none}}
-@media print{body{background:#fff;font-size:9.6pt;line-height:1.31}h1{font-size:22pt}h2{margin:11px 0 5px;font-size:10.5pt}.job{margin:0 0 8px}li{margin:1px 0}.bar,.toast{display:none}main{margin:0;padding:0;box-shadow:none;max-width:none}h2{break-after:avoid}h3,.meta{break-after:avoid}@page{size:A4;margin:9mm 13mm}}
+@media print{.contact{font-size:9.3pt}body{background:#fff;font-size:9.6pt;line-height:1.31}h1{font-size:22pt}h2{margin:11px 0 5px;font-size:10.5pt}.job{margin:0 0 8px}li{margin:1px 0}.bar,.toast{display:none}main{margin:0;padding:0;box-shadow:none;max-width:none}h2{break-after:avoid}h3,.meta{break-after:avoid}@page{size:A4;margin:9mm 13mm}}
 </style>
 </head>
 <body>
@@ -42,7 +42,9 @@ a{color:#1a3fd8;text-decoration:none}a:hover{text-decoration:underline}.pfl{marg
 <header>
 <h1>Gabriel Cardoso</h1>
 <p class="title">Product Owner Pleno | Produtos Digitais | Metodologias Ágeis | IA Aplicada</p>
-<p class="contact">Campo Grande, MS, Brasil | <a href="https://wa.me/5567992014551">(67) 99201-4551</a> | <a href="mailto:gabrielcardosotg11@gmail.com">gabrielcardosotg11@gmail.com</a> | <a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">linkedin.com/in/gabriel-cardoso-b970a71a2</a> | <a href="https://github.com/gabrielcardososr">github.com/gabrielcardososr</a> | Portfólio: <a href="https://portfolio-gabrielcardososr.vercel.app">portfolio-gabrielcardososr.vercel.app</a></p>
+<p class="contact"><span>Campo Grande, MS, Brasil</span><span><b>WhatsApp:</b> <a href="https://wa.me/5567992014551">(67) 99201-4551</a></span><span><b>E-mail:</b> <a href="mailto:gabrielcardosotg11@gmail.com">gabrielcardosotg11@gmail.com</a></span></p>
+<p class="contact"><span><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">linkedin.com/in/gabriel-cardoso-b970a71a2</a></span><span><b>GitHub:</b> <a href="https://github.com/gabrielcardososr">github.com/gabrielcardososr</a></span></p>
+<p class="contact"><span><b>Portfólio:</b> <a href="https://portfolio-gabrielcardososr.vercel.app">portfolio-gabrielcardososr.vercel.app</a></span></p>
 </header>
 
 <section><h2>Resumo profissional</h2>
