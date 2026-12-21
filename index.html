@@ -487,7 +487,9 @@ blockquote{border-radius:22px}
     <div class="tl-bar"><div class="tl-f" role="group" aria-label="Filtrar entregas por frente"></div><div class="tl-nav"><button type="button" class="tl-prev" aria-label="Voltar">&#8592;</button><button type="button" class="tl-next" aria-label="Avançar">&#8594;</button></div></div>
     <div class="tl-track" tabindex="0" aria-label="Linha do tempo das entregas"></div>
   </div>
-  <p class="src">Lançamentos de 2025 e entregas do time PMD (Portal, App, Totem, Agente Digital e Painel ADM) registradas no Azure DevOps de janeiro a 16 de dezembro de 2026.</p>
+  <h3 class="sub-t">Sistemas internos da Inovvati em 2026</h3>
+  <div class="fr"><div><strong>60</strong><b>Site Inovvati</b><span>Novo site estruturado, aba Portal do Titular, troca do reCAPTCHA pelo Cloudflare, Política de Sanções e Conformidade e Relatório de Igualdade Salarial.</span></div><div><strong>7</strong><b>Carreiras</b><span>Histórico e lastro de candidaturas no PDF do candidato, protótipo do perfil administrativo e melhorias na inscrição em vagas.</span></div><div><strong>2</strong><b>Portal do Colaborador</b><span>Informes de rendimento na área do colaborador e correção de segurança no Node.js.</span></div></div>
+  <p class="src">Lançamentos de 2025 e entregas do time PMD (Portal, App, Totem, Agente Digital e Painel ADM) e dos sistemas da Inovvati (Site, Carreiras e Área do Colaborador), registradas no Azure DevOps de janeiro a 16 de dezembro de 2026. Nos cards dos sistemas da Inovvati, os números são de histórias concluídas.</p>
 </div></section>
 
 <section id="ia" class="ia"><div class="w">
@@ -806,8 +808,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
 </script>
 <script>
 (function(){
-const F={lan:['Lançamentos','#3b5bfd'],seg:['Segurança','#e5484d'],hab:['Habilitação','#12a594'],pag:['Pagamentos e veículos','#f5a524'],pla:['Plataforma','#8e4ec6'],tot:['Totem','#0090ff'],age:['Agente Digital','#46a758']};
-const D=[
+const F={lan:['Lançamentos','#3b5bfd'],seg:['Segurança','#e5484d'],hab:['Habilitação','#12a594'],pag:['Pagamentos e veículos','#f5a524'],pla:['Plataforma','#8e4ec6'],tot:['Totem','#0090ff'],age:['Agente Digital','#46a758'],ino:['Sistemas Inovvati','#d6409f']};
+const D0=[
 ['2024-11','','ini','Assumi o time como PO','Portal, App e Totem do Detran-MS.',1],
 ['2025-04','','lan','Novo Portal Meu Detran','Visitas por mês 58% maiores e cadastro pelo gov.br.',1],
 ['2025-09','','lan','Novo App Meu Detran','Acessos por mês 90% maiores no 1º ano.',1],
@@ -859,8 +861,25 @@ const D=[
 ['2026-11','06/11','pla','Modo de manutenção','Apps'],
 ['2026-11','13/11','hab','Rastreamento de CNH/PID','Portal e App'],
 ['2026-12','07/12','pla','Autenticidade de documentos (assinatura digital)','Portal'],
-['2026-12','15/12','pag','Certidão de Propriedade','Portal']];
-F.ini=['Início','#3b5bfd'];const root=document.getElementById('tl');if(!root)return;
+['2026-12','15/12','pag','Certidão de Propriedade','Portal'],
+['2026-01','12/01','ino','Protótipo e componentes do perfil administrativo','Carreiras'],
+['2026-04','07/04','ino','Política de Sanções e Conformidade','Site Inovvati'],
+['2026-05','29/05','ino','Nova aba Portal do Titular (LGPD)','Site Inovvati'],
+['2026-06','11/06','ino','Novo texto do disparo automático de e-mails','Carreiras'],
+['2026-06','23/06','ino','Histórico de candidaturas no PDF do candidato','Carreiras'],
+['2026-08','11/08','ino','Informes de Rendimento na Área do Colaborador','Área do Colaborador'],
+['2026-08','12/08','ino','Correção da indisponibilidade na inscrição em vagas','Carreiras'],
+['2026-09','14/09','ino','Relatório de Igualdade Salarial no site','Site Inovvati'],
+['2026-09','14/09','ino','Correção do CEP em Contato e Ouvidoria','Site Inovvati'],
+['2026-09','16/09','ino','Atualização do organograma','Site Inovvati'],
+['2026-10','01/10','ino','Troca do reCAPTCHA pelo CAPTCHA da Cloudflare','Site Inovvati'],
+['2026-11','04/11','ino','Atualização do Node.js contra vulnerabilidade','Site Inovvati e Carreiras'],
+['2026-11','06/11','ino','Atualização do Node.js contra vulnerabilidade','Área do Colaborador'],
+['2026-11','10/11','ino','Correção do link do Portal do Titular','Site Inovvati'],
+['2026-11','11/11','ino','Lastro de candidaturas','Carreiras'],
+['2026-11','11/11','ino','Correção de instabilidade no portal','Carreiras'],
+['2026-12','07/12','ino','Novo site da Inovvati','Site Inovvati']];
+const D=D0.map((d,i)=>[d,i]).sort((a,b)=>a[0][0]<b[0][0]?-1:a[0][0]>b[0][0]?1:((a[0][1]||'').slice(0,2)-(b[0][1]||'').slice(0,2))||a[1]-b[1]).map(x=>x[0]);F.ini=['Início','#3b5bfd'];const root=document.getElementById('tl');if(!root)return;
 const tr=root.querySelector('.tl-track'),fb=root.querySelector('.tl-f'),pv=root.querySelector('.tl-prev'),nx=root.querySelector('.tl-next');
 const mes=['jan.','fev.','mar.','abr.','mai.','jun.','jul.','ago.','set.','out.','nov.','dez.'];
 const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
