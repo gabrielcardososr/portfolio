@@ -71,9 +71,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .b-phone{grid-column:span 4;grid-row:span 2;background:var(--acc);border:0;display:grid;place-items:end center;min-height:440px;padding:70px 20px 0}
 .b-phone .lbl{position:absolute;top:22px;left:24px;right:24px;color:#fff;font:700 15px "Plus Jakarta Sans",sans-serif;display:flex;justify-content:space-between;gap:10px}
 .b-phone .lbl small{font:500 13px Inter,sans-serif;opacity:.85}
-.b-stat{grid-column:span 3}
+.b-stat{grid-column:span 3;display:flex;flex-direction:column;justify-content:flex-start;gap:8px;padding:clamp(20px,2vw,26px) clamp(18px,1.8vw,24px)}
 .b-stat strong{display:block;font:800 clamp(40px,4.4vw,56px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin-bottom:6px}
-.b-stat span{color:var(--mute);font-size:15px}
+.b-stat span{display:block;color:var(--mute);font-size:clamp(15px,1.15vw,17px);line-height:1.35}
 .b-stat.dark{background:var(--dark);color:var(--on);border-color:var(--dark)}
 .b-stat.dark span{color:#a0a3ab}
 .b-where{grid-column:span 3;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
@@ -281,6 +281,7 @@ blockquote{justify-content:flex-start}
 .cbox .acts{display:flex;flex-direction:column;gap:10px;position:relative}
 .cbox .btn{background:#fff;color:#0f0f12;border:0;justify-content:space-between}
 .cbox .btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.cbox .wa svg{position:static;width:20px;height:20px;opacity:1;fill:currentColor;display:block}
 .cbox .mail{font-size:15px;color:#dfe5ff;overflow-wrap:anywhere;padding-left:4px}
 .cbox svg{position:absolute;right:-60px;top:-60px;width:260px;opacity:.18}
 @media(max-width:820px){.cbox{grid-template-columns:1fr}}
@@ -349,7 +350,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .kc.big{grid-row:span 2;background:linear-gradient(150deg,var(--acc),#6d4cf5);color:#fff;border:0;justify-content:flex-end}
 .kc.big strong{color:#fff;font-size:clamp(44px,4.6vw,64px);white-space:nowrap}
 .kc.big b{font-size:20px}.kc.big span{color:#dfe5ff;font-size:15px}
-.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
 .lc{background:var(--dark);color:var(--on);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
 .lc small{color:#8fa2ff;font-weight:600;font-size:13px}
 .lc b{font:700 18px "Plus Jakarta Sans",sans-serif}
@@ -360,15 +361,47 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .kpi{margin-top:4px;font-size:13.5px;font-weight:600;color:#8fe3b0;display:flex;align-items:center;gap:8px}
 .kpi::before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e;flex:none}
 
-.res .kg{grid-template-columns:repeat(4,minmax(0,1fr))}
-.res .kc.big{grid-row:span 2}
 .gg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .gg div{background:var(--acc2);border-radius:22px;padding:20px 22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .gg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acc)}
 .gg span{font-weight:600}
 @media(max-width:760px){.gg{grid-template-columns:1fr}}
+/* entregas do time */
+.dg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dg div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
+.dg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acc);margin-bottom:6px}
+.dg b{font:700 16px/1.3 "Plus Jakarta Sans",sans-serif}
+.dg span{color:var(--mute);font-size:14px;line-height:1.45}
+.fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.fr div{background:var(--dark);color:var(--on);border-radius:22px;padding:20px 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;align-content:start}
+.fr strong{grid-row:span 2;font:800 clamp(30px,3vw,40px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:#8fa2ff;min-width:1.4em}
+.fr b{font:700 17px/1.3 "Plus Jakarta Sans",sans-serif}
+.fr span{color:#a0a3ab;font-size:14px;line-height:1.45}
+.src{font-size:13.5px;color:var(--mute);margin:12px 0 0}
+@media(max-width:980px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.fr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fr{grid-template-columns:1fr}}
+@media(max-width:380px){.dg{grid-template-columns:1fr}}
+
+/* responsividade: celular */
+@media(max-width:480px){
+.b-stat{padding:18px}
+.b-stat strong{font-size:34px}
+.b-stat span{font-size:14px;line-height:1.4;display:block}
+.kc.big strong{font-size:48px}
+.gg div{padding:16px 18px}
+.head{margin-bottom:22px}
+.card .body{padding:18px 18px 22px}
+.vis,.card.feat .vis{height:260px}
+blockquote{border-radius:22px}
+.cbox{border-radius:28px}
+}
+/* responsividade: telas grandes */
+@media(min-width:1600px){.w{max-width:1400px}nav{width:min(1120px,calc(100% - 24px))}.vis{height:320px}.card.feat .vis{height:360px}}
+/* acima de 1700px o site inteiro cresce junto com a tela (escala definida no script do head) */
+@media(min-width:1700px){body{zoom:var(--z,1)}.w{padding-inline:24px}}
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');
+(function(){var r=document.documentElement;function z(){var w=window.innerWidth;r.style.setProperty('--z',w>=1700?Math.min(w*.86/1448,3).toFixed(3):'1')}z();addEventListener('resize',z)})()</script>
 </head>
 <body>
 <nav aria-label="Principal">
@@ -383,7 +416,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
   <div class="b b-main">
     <div class="top"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div><p class="role">Product Owner · Produtos digitais · Agilidade · IA aplicada</p></div>
     <h1 class="name"><span class="w1">Gabriel</span> <span class="w2">Cardoso</span></h1>
-    <div class="bot"><p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran, que somaram 25,8 milhões de serviços em 2026.</p><div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a><a href="https://wa.me/5567992014551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></a></div></div></div>
+    <div class="bot"><p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran, que hoje somam cerca de 25,8 milhões de serviços por ano.</p><div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a><a href="https://wa.me/5567992014551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a></div></div></div>
   </div>
   <div class="b b-stat dark"><strong>11</strong><span>produtos digitais no portfólio</span></div>
   <div class="b b-stat"><strong id="ncourses"></strong><span>cursos e certificações</span></div>
@@ -413,12 +446,16 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 </div></section>
 
 <section id="resultados" class="res"><div class="w">
-  <div class="head"><div><div class="kick">Resultados</div><h2>Impacto dos serviços digitais do Detran-MS</h2></div><p>Resultados dos produtos conduzidos pelo time em que sou Product Owner. Dados de 2025 a 2026 no App e no Portal e de 2022 a 2026 nos totens (2026 até 12 de dezembro).</p></div>
-  <div class="kg"><div class="kc big"><strong>25,8 mi</strong><b>serviços digitais em 2026</b><span>Cerca de 75 mil por dia, no Portal, no App (Android e iOS) e no Totem.</span></div><div class="kc "><strong>+90%</strong><b>acessos ao app em um ano</b><span>5,2 milhões de acessos em 2 anos; no iOS, mais que dobraram (+106%).</span></div><div class="kc "><strong>700 mil</strong><b>downloads do app em 2 anos</b><span>Com crescimento de 42% em 2026.</span></div><div class="kc "><strong>15,2 mi</strong><b>visitas ao Portal em 2 anos</b><span>Entre 2025 e 2026.</span></div><div class="kc "><strong>+1 mi</strong><b>cidadãos cadastrados</b><span>Entre 2025 e 2026, com cadastro migrado para o gov.br e combate a contas falsas.</span></div><div class="kc "><strong>16</strong><b>serviços digitais monitorados</b><span>Em Veículos (12 mi de execuções), Habilitação (9,3 mi) e Infrações (4,5 mi) em 2026.</span></div><div class="kc "><strong>4x</strong><b>acessos aos totens entre 2022 e 2024</b><span>De 62 mil para 246 mil por ano; 857 mil acessos desde 2022.</span></div></div>
-  <h3 class="sub-t">Sem precisar ir ao Detran em 2026</h3>
-  <div class="gg"><div><strong>104 mil</strong><span>renovações de CNH</span></div><div><strong>877 mil</strong><span>CRLVs emitidos</span></div><div><strong>1,2 mi</strong><span>guias de débito online</span></div></div>
-  <h3 class="sub-t">Lançamentos de 2026</h3>
-  <div class="lg"><div class="lc"><small>mar. 2026</small><b>Guia Flex</b><span>390 mil usos desde o lançamento.</span></div><div class="lc"><small>abr. 2026</small><b>1ª Habilitação digital</b><span>2,8 mil processos desde o lançamento.</span></div><div class="lc"><small>ago. 2026</small><b>Novo parque de totens</b><span>Substituição de todos os totens: 35 novos em pelo menos 5 cidades de MS e 30 mil serviços em 4 meses.</span></div></div>
+  <div class="head"><div><div class="kick">Resultados</div><h2>Impacto dos serviços digitais do Detran-MS</h2></div><p>Resultados dos produtos conduzidos pelo time em que sou Product Owner. Números desde nov. 2024, quando assumi o time, comparando antes e depois do novo Portal (abr. 2025) e do novo App (set. 2025). Dados até 11 de dezembro de 2026.</p></div>
+  <div class="kg"><div class="kc big"><strong>25,8 mi</strong><b>serviços digitais por ano</b><span>Cerca de 75 mil por dia, no Portal, no App (Android e iOS) e no Totem.</span></div><div class="kc "><strong>5,5 mi</strong><b>acessos ao app desde nov. 2024</b><span>No 1º ano do novo app, a média mensal subiu 90%: de 142 mil para 269 mil acessos.</span></div><div class="kc "><strong>740 mil</strong><b>downloads do app desde nov. 2024</b><span>Média mensal 66% maior no 1º ano do novo app.</span></div><div class="kc "><strong>16,1 mi</strong><b>visitas ao Portal desde nov. 2024</b><span>Média mensal 58% maior no 1º ano do novo portal: de 451 mil para 714 mil.</span></div><div class="kc "><strong>+1 mi</strong><b>cadastros desde nov. 2024</b><span>Com o novo portal e o cadastro pelo gov.br, a média passou de 5,5 mil para 51 mil por mês (9x).</span></div><div class="kc "><strong>16</strong><b>serviços digitais monitorados</b><span>Em Veículos, Habilitação e Infrações, acompanhados no Power BI.</span></div><div class="kc "><strong>35</strong><b>totens novos no estado</b><span>Todo o parque trocado em ago. 2026, em pelo menos 5 cidades de MS, com 49 mil serviços concluídos até dez. 2026.</span></div></div>
+  <h3 class="sub-t">Sem precisar ir ao Detran, desde o novo Portal (abr. 2025)</h3>
+  <div class="gg"><div><strong>190 mil</strong><span>renovações de CNH</span></div><div><strong>1,2 mi</strong><span>CRLVs emitidos</span></div><div><strong>1,8 mi</strong><span>guias de débito online</span></div></div>
+  <h3 class="sub-t">Lançamentos desde nov. 2024</h3>
+  <div class="lg"><div class="lc"><small>abr. 2025</small><b>Novo Portal Meu Detran</b><span>Visitas por mês 58% maiores e cadastro pelo gov.br.</span></div><div class="lc"><small>set. 2025</small><b>Novo App Meu Detran</b><span>Acessos por mês 90% maiores no 1º ano.</span></div><div class="lc"><small>mar. 2026</small><b>Guia Flex</b><span>390 mil usos desde o lançamento.</span></div><div class="lc"><small>abr. 2026</small><b>1ª Habilitação digital</b><span>2,8 mil processos desde o lançamento.</span></div><div class="lc"><small>ago. 2026</small><b>Novo parque de totens</b><span>35 totens novos em pelo menos 5 cidades, com serviços de veículos, habilitação e infrações.</span></div></div>
+  <h3 class="sub-t">Entregas do time no último ano</h3>
+  <div class="dg"><div><strong>48</strong><b>entregas em produção</b><span>Funcionalidades publicadas para o cidadão e para o Detran, 9 só em outubro.</span></div><div><strong>698</strong><b>histórias concluídas</b><span>432 de projeto e 266 de suporte, média de 58 por mês em 24 sprints.</span></div><div><strong>+78%</strong><b>de histórias no 2º semestre</b><span>De 251 para 447 histórias, com recorde em outubro: 112.</span></div><div><strong>266</strong><b>suportes atendidos</b><span>97% dos abertos no ano já resolvidos, com média de 0,9 h por suporte.</span></div></div>
+  <div class="fr"><div><strong>14</strong><b>Segurança</b><span>Gov.br obrigatório, Captcha, limite de sessões e bloqueio de usuários suspeitos.</span></div><div><strong>10</strong><b>Habilitação</b><span>1ª Habilitação em 2 fases no Portal e no App, CNH impressa e rastreamento de CNH.</span></div><div><strong>9</strong><b>Plataforma e comunicação</b><span>Modo de manutenção, monitoramento dos serviços, Painel ADM e notificações.</span></div><div><strong>6</strong><b>Pagamentos e veículos</b><span>Pagamento com cartão no Portal e no App, Guia Flex 2.0 e Certidão de Propriedade.</span></div><div><strong>5</strong><b>Agente Digital</b><span>Login com Gov.br, biometria facial, OCR de placa e guia de débitos.</span></div><div><strong>4</strong><b>Totem</b><span>Novos serviços de veículos, habilitação e infrações, com pagamento com cartão.</span></div></div>
+  <p class="src">Entregas do time PMD (Portal, App, Totem, Agente Digital e Painel ADM), registradas no Azure DevOps de janeiro a 16 de dezembro de 2026.</p>
 </div></section>
 
 <section id="ia" class="ia"><div class="w">
@@ -486,7 +523,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
     <div class="acts">
       <a class="btn" href="mailto:gabrielcardosotg11@gmail.com">Enviar e-mail <span>→</span></a>
       <button class="btn o" type="button" id="copy">Copiar e-mail <span id="copyok">⧉</span></button>
-      <a class="btn o" href="https://wa.me/5567992014551">WhatsApp: (67) 99201-4551 <span>↗</span></a>
+      <a class="btn o" href="https://wa.me/5567992014551">WhatsApp: (67) 99201-4551 <span class="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></span></a>
       <a class="btn o" href="https://www.linkedin.com/in/gabriel-cardoso-b970a71a2">LinkedIn <span>↗</span></a>
       <a class="btn o" href="https://github.com/gabrielcardososr">GitHub <span>↗</span></a>
       <a class="btn o" href="Curriculo-Gabriel-Cardoso.pdf" download>Baixar currículo (PDF) <span>↓</span></a>
@@ -518,20 +555,20 @@ const D = {
     ['Tecnologia e dados', ['SQL', 'Banco de dados', 'Análise de dados', 'Habilidades analíticas', 'Python', 'Tecnologia da informação']]
   ],
   proj: [
-    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', k: '5,2 mi acessos e 700 mil downloads em 2 anos · +90% de acessos em 2026', r: ['Backlog e releases', 'Integrações com APIs', 'Funcionalidades'], imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
-    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', k: '15,2 mi visitas em 2 anos', r: ['Migração do legado', 'Roadmap', 'Integrações'], web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
-    {g: 'Detran-MS', t: 'Agente Digital MS', r: ['Ideação com a Fiscalização', 'Requisitos', 'Backlog'], imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
+    {g: 'Detran-MS', t: 'Aplicativo Meu Detran', k: '5,5 mi acessos e 740 mil downloads desde nov. 2024 · +90% de acessos por mês após o novo app', r: ['Backlog e releases', 'Integrações com APIs', 'Funcionalidades'], imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
+    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', k: '16,1 mi visitas desde nov. 2024 · +58% de visitas por mês após o novo portal', r: ['Migração do legado', 'Roadmap', 'Integrações'], web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
+    {g: 'Detran-MS', t: 'Agente Digital MS', k: '5 entregas em 2026: Gov.br, biometria facial e OCR de placa', r: ['Ideação com a Fiscalização', 'Requisitos', 'Backlog'], imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
     {g: 'Detran-MS', t: 'Vistoria Veicular', r: ['Fluxos', 'Requisitos', 'Alinhamento com o negócio'], imgs: ['vistoria-1','vistoria-2'], when: 'nov. 2024 a hoje', v: 'phone', c: '#22c55e', bg: '#0c2f2b', d: 'App que digitaliza a vistoria de veículos, com fluxos e requisitos alinhados às áreas de negócio.'},
-    {g: 'Detran-MS', t: 'Totem de Autoatendimento', k: 'Parque renovado em 2026: 35 totens e 30 mil serviços em 4 meses', r: ['Sustentação', 'Integrações'], imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e substituição de todo o parque em agosto de 2026, com integrações com a base do Detran.'},
+    {g: 'Detran-MS', t: 'Totem de Autoatendimento', k: 'Parque renovado em 2026: 35 totens e 49 mil serviços concluídos', r: ['Sustentação', 'Integrações'], imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e substituição de todo o parque em agosto de 2026, com integrações com a base do Detran.'},
     {g: 'Inovvati', t: 'Portal Carreiras', r: ['Requisitos', 'Experiência de candidatos e RH'], web: 'carreiras-web', imgs: ['carreiras-web','carreiras-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#a855f7', bg: '#241536', d: 'Plataforma de vagas e candidaturas, pensada para candidatos e recrutadores, com RH e tecnologia.'},
-    {g: 'Inovvati', t: 'Site institucional', r: ['Reformulação', 'Comunicação das soluções'], web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
+    {g: 'Inovvati', t: 'Site institucional', k: '60 histórias entregues em 2026', r: ['Reformulação', 'Comunicação das soluções'], web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
     {g: 'Agro2Business', t: 'Marketplace Agro2Business', r: ['Pagamentos e logística', 'Escala da operação', 'Growth'], web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', feat: 1, d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
     {g: 'Agro2Business', t: 'Leilão Reverso', r: ['Regras de negócio', 'Funcionalidades', 'Fluxos'], web: 'leilao-web', imgs: ['leilao-web','leilao-1'], when: 'dez. 2020 a abr. 2025', v: 'web', c: '#f59e0b', bg: '#2e220a', d: 'Modelo de negociação competitiva entre compradores e fornecedores: regras, funcionalidades e fluxos.'},
     {g: 'Agro2Business', t: 'AgroNews', r: ['Categorias de conteúdo', 'Experiência do leitor'], web: 'agronews-web', imgs: ['agronews-web','agronews-1'], when: 'dez. 2020 a mar. 2025', v: 'web', c: '#84cc16', bg: '#1a2410', d: 'Portal de notícias do agronegócio, das categorias de conteúdo à experiência do leitor.'},
     {g: 'Agro2Business', t: 'AgroVagas', r: ['Candidatos e empresas'], web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
   ],
   exp: [
-    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate), valido protótipos no Figma e crio agentes de IA para análise de requisitos, de dados e de código. Também produzo os relatórios executivos anuais para a presidência do Detran-MS, analisando mais de 26 milhões de registros em 2 bancos MySQL, com automação em Python e Power BI que reduziu a geração do relatório a uma consulta de cerca de 20 minutos.'},
+    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate), valido protótipos no Figma e crio agentes de IA para análise de requisitos, de dados e de código. No último ano, o time colocou 48 entregas em produção e concluiu 698 histórias, 78% a mais no 2º semestre, com 14 entregas de segurança e 266 suportes atendidos. Também produzo os relatórios executivos anuais para a presidência do Detran-MS, analisando mais de 26 milhões de registros em 2 bancos MySQL, com automação em Python e Power BI que reduziu a geração do relatório a uma consulta de cerca de 20 minutos.'},
     {when: 'nov. 2023 a mai. 2025', t: 'Product Owner Pleno', org: 'Marketplace Agro2Business.com · Remoto', d: 'Promovido a Pleno: além do time técnico, passei a gerir o time comercial com métodos ágeis e growth hacking, analisei dados com Power BI e Google Analytics, apoiei decisões de produto e de negócio, captação de investimentos e relatórios ao CEO e investidores, e selecionei e supervisionei estagiários.'},
     {when: 'dez. 2020 a nov. 2023', t: 'Product Owner Júnior', org: 'Marketplace Agro2Business.com · Remoto', d: 'Comecei como PO liderando produtos digitais: backlog e cerimônias com Scrum e Kanban (ZenHub, GitLab, Trello, Space), melhoria contínua com feedback de usuários, SEO e mídia paga. Também atuei no desenvolvimento full stack com Ruby on Rails e JavaScript, Docker, Git, testes com BDD e RSpec e integrações com gateways de pagamento.'},
     {when: 'out. 2020 a fev. 2021', t: 'Analista de Sistemas (estágio)', org: 'Alvorada Produtos Agropecuários', d: 'Monitoramento de servidores Windows Server, permissões de usuários, suporte remoto, VPNs, documentação de processos e automações internas.'},
