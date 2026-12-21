@@ -21,7 +21,7 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f4f4f1,#0b0b0d);--card:light-dark(#ffffff,#16161a);--ink:light-dark(#0f0f12,#f2f2f0);--mute:light-dark(#5c5f66,#a0a3ab);
---line:light-dark(#e4e4df,#26262c);--acc:#3b5bfd;--acc2:light-dark(#e8ecff,#1b2150);--dark:#0f0f12;--on:#f4f4f1;--hot:#ff5b36}
+--line:light-dark(#e4e4df,#26262c);--acc:#3b5bfd;--acct:light-dark(#3b5bfd,#8fa2ff);--acc2:light-dark(#e8ecff,#1b2150);--dark:#0f0f12;--on:#f4f4f1;--hot:#ff5b36}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -35,7 +35,7 @@ p{margin:0 0 12px}
 section{padding-block:clamp(40px,5vw,72px)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
 .head p{color:var(--mute);max-width:46ch;margin:0}
-.kick{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--acc);margin-bottom:14px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--acct);margin-bottom:14px}
 .kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
 
 /* nav */
@@ -58,7 +58,7 @@ nav .cta{flex:none;text-decoration:none;background:var(--acc);color:#fff;font-we
 .b-main{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:end;min-height:400px}
 .b-main .hl{display:flex;flex-direction:column;justify-content:space-between;gap:40px;height:100%}
 .b-main h1{font-size:clamp(58px,9vw,136px);font-weight:800;letter-spacing:-.05em;line-height:.88}
-.b-main .role{margin:0;font:700 13px/1.4 "Plus Jakarta Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
+.b-main .role{margin:0;font:700 13px/1.4 "Plus Jakarta Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acct)}
 .b-main .hr{display:flex;flex-direction:column;gap:22px;padding-bottom:6px}
 .b-main .hr .lead{margin:0}
 @media(max-width:860px){.b-main{grid-template-columns:1fr;gap:26px;min-height:0}.b-main .hl{gap:28px}}
@@ -111,7 +111,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 #sobre .txt p.big{max-width:56ch;font:600 clamp(22px,2.4vw,28px)/1.3 "Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.015em}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{padding:10px 16px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:500;font-size:15px}
-.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;align-items:start}.sg{margin:0}.sg h4{margin:0 0 8px;font:700 14px Inter,sans-serif;color:var(--acc)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;align-items:start}.sg{margin:0}.sg h4{margin:0 0 8px;font:700 14px Inter,sans-serif;color:var(--acct)}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,34px)}
 .panel h3{margin-bottom:16px}
 @media(max-width:860px){.about{grid-template-columns:1fr}}
@@ -190,7 +190,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .soc svg{width:20px;height:20px;fill:currentColor}
 .how{padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;counter-reset:st}
 .how li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;counter-increment:st}
-.how li::before{content:"0" counter(st);display:block;font:800 13px "Plus Jakarta Sans",sans-serif;color:var(--acc);margin-bottom:10px;letter-spacing:.06em}
+.how li::before{content:"0" counter(st);display:block;font:800 13px "Plus Jakarta Sans",sans-serif;color:var(--acct);margin-bottom:10px;letter-spacing:.06em}
 .how b{display:block;font:700 18px/1.2 "Plus Jakarta Sans",sans-serif;margin-bottom:6px}
 .how span{color:var(--mute);font-size:15px;line-height:1.5;display:block}
 .how-t{font:700 14px Inter,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin:0 0 14px}
@@ -203,8 +203,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .cert b{font:700 15.5px/1.3 "Plus Jakarta Sans",sans-serif}
 .cert span{font-size:13.5px;color:#a0a3ab}
 .sub-t{font:700 18px "Plus Jakarta Sans",sans-serif;margin:0 0 14px;display:flex;align-items:center;gap:10px}
-.sub-t .ic{color:var(--acc)}
-.chips .more-sk{cursor:pointer;background:transparent;border:1px dashed var(--line);color:var(--acc);font:600 15px Inter,sans-serif;padding:10px 16px;border-radius:999px}
+.sub-t .ic{color:var(--acct)}
+.chips .more-sk{cursor:pointer;background:transparent;border:1px dashed var(--line);color:var(--acct);font:600 15px Inter,sans-serif;padding:10px 16px;border-radius:999px}
 .repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
 .repo{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;transition:transform .25s ease,border-color .25s}
 .repo:hover{transform:translateY(-4px);border-color:var(--acc)}
@@ -212,7 +212,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .repo h3{font-size:18px}
 .repo p{color:var(--mute);font-size:15px;margin:0}
 .repo .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.repo .tags span{font-size:12.5px;font-weight:600;background:var(--acc2);color:var(--acc);border-radius:999px;padding:4px 10px}
+.repo .tags span{font-size:12.5px;font-weight:600;background:var(--acc2);color:var(--acct);border-radius:999px;padding:4px 10px}
 .menu{display:none;flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14.5px Inter,sans-serif;cursor:pointer;margin-left:auto}
 @media(max-width:900px){nav .links{display:none}nav .menu{display:block}nav.open{border-radius:26px;flex-wrap:wrap}nav.open .links{display:flex;flex-direction:column;flex-basis:100%;order:3;padding:6px 4px 8px}nav.open .links a{padding:12px 14px;color:var(--ink)}}
 footer .w a{color:var(--mute);text-decoration:none;margin-left:16px}footer .w a:hover{color:var(--ink)}
@@ -220,7 +220,7 @@ footer .w a{color:var(--mute);text-decoration:none;margin-left:16px}footer .w a:
 /* journey */
 .rows{border-top:1px solid var(--line)}
 .r{display:grid;grid-template-columns:180px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
-.r .when{font-weight:600;color:var(--acc)}
+.r .when{font-weight:600;color:var(--acct)}
 .r .org{color:var(--mute);margin-top:4px}
 .r p{color:var(--mute);margin:0}
 @media(max-width:760px){.r{grid-template-columns:1fr;gap:6px}}
@@ -235,7 +235,7 @@ footer .w a{color:var(--mute);text-decoration:none;margin-left:16px}footer .w a:
 /* courses */
 .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
 .cats .panel h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.cats .panel h3 small{font:600 14px Inter,sans-serif;color:var(--acc);flex:none}
+.cats .panel h3 small{font:600 14px Inter,sans-serif;color:var(--acct);flex:none}
 .acad{margin-bottom:28px}
 .cmore{display:flex;justify-content:center;margin-top:20px}
 .ctabs button{border-color:var(--line);color:var(--mute)}
@@ -245,7 +245,7 @@ footer .w a{color:var(--mute);text-decoration:none;margin-left:16px}footer .w a:
 .clist li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
 .clist b{font-weight:600;line-height:1.35}
 .clist span{color:var(--mute);font-size:14px}
-.clist em{font-style:normal;color:var(--acc);font-size:13px;font-weight:600}
+.clist em{font-style:normal;color:var(--acct);font-size:13px;font-weight:600}
 .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .tabs button{display:inline-flex;align-items:center;gap:8px}
 .ttl{display:flex;align-items:center;gap:12px}
@@ -253,8 +253,8 @@ footer .w a{color:var(--mute);text-decoration:none;margin-left:16px}footer .w a:
 .badge .ic{width:20px;height:20px}
 .clist li{flex-direction:row;align-items:flex-start;gap:12px}
 .clist li>div{display:flex;flex-direction:column;gap:2px;min-width:0}
-.cic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--acc2);color:var(--acc);flex:none}
-.ih{display:flex;align-items:center;gap:10px}.ih .ic{color:var(--acc);width:22px;height:22px}
+.cic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--acc2);color:var(--acct);flex:none}
+.ih{display:flex;align-items:center;gap:10px}.ih .ic{color:var(--acct);width:22px;height:22px}
 /* quotes */
 .quotes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.quotes::-webkit-scrollbar{display:none}
 .quotes blockquote{flex:0 0 min(100%,560px);scroll-snap-align:start}
@@ -269,11 +269,11 @@ blockquote{justify-content:flex-start}
 .qt:not(.open):has(+ .more)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3em;background:linear-gradient(transparent,var(--card))}
 .qt p{font:500 17px/1.6 Inter,sans-serif;margin:0 0 10px}
 .qt p:first-child{font:600 clamp(18px,1.7vw,20px)/1.45 "Plus Jakarta Sans",sans-serif;letter-spacing:-.01em}
-.more{align-self:flex-start;background:none;border:0;color:var(--acc);font:600 15px Inter,sans-serif;cursor:pointer;padding:10px 0;min-height:44px}
+.more{align-self:flex-start;background:none;border:0;color:var(--acct);font:600 15px Inter,sans-serif;cursor:pointer;padding:10px 0;min-height:44px}
 .who{margin-top:auto}
 .who span{display:block}
 .who{display:flex;align-items:center;gap:12px}
-.av{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--acc2);color:var(--acc);display:grid;place-items:center;font:800 16px "Plus Jakarta Sans",sans-serif;flex:none}
+.av{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--acc2);color:var(--acct);display:grid;place-items:center;font:800 16px "Plus Jakarta Sans",sans-serif;flex:none}
 .who b{display:block}.who span{color:var(--mute);font-size:14px}
 .note{font-size:14px;color:var(--mute);margin-top:16px}
 
@@ -343,12 +343,12 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .aib .ic{width:22px;height:22px}
 .ait{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
 .ait span{font:700 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-right:6px}
-.ait b{font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;background:var(--acc2);color:var(--acc)}
+.ait b{font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;background:var(--acc2);color:var(--acct)}
 
 .res .kg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .kc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:4px;transition:transform .3s ease,box-shadow .3s ease}
 .kc:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
-.kc strong{font:800 clamp(30px,3.2vw,42px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;color:var(--acc);margin-bottom:8px}
+.kc strong{font:800 clamp(30px,3.2vw,42px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;color:var(--acct);margin-bottom:8px}
 .kc b{font:700 16px/1.3 "Plus Jakarta Sans",sans-serif}
 .kc span{color:var(--mute);font-size:14px;line-height:1.45}
 .kc.big{grid-row:span 2;background:linear-gradient(150deg,var(--acc),#6d4cf5);color:#fff;border:0;justify-content:flex-end}
@@ -367,7 +367,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 
 .gg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .gg div{background:var(--acc2);border-radius:22px;padding:20px 22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.gg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acc)}
+.gg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acct)}
 .gg span{font-weight:600}
 @media(max-width:760px){.gg{grid-template-columns:1fr}}
 /* entregas do time */
@@ -388,7 +388,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .tl-m{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 16px 10px;display:flex;flex-direction:column;min-width:0}
 .tl-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:10px;margin-bottom:4px;border-bottom:1px solid var(--line)}
 .tl-h b{font:700 16px "Plus Jakarta Sans",sans-serif}
-.tl-h span{font:800 20px/1 "Plus Jakarta Sans",sans-serif;color:var(--acc)}
+.tl-h span{font:800 20px/1 "Plus Jakarta Sans",sans-serif;color:var(--acct)}
 .tl-h span small{font:500 12px Inter,sans-serif;color:var(--mute);margin-left:4px}
 .tl-c{display:grid;grid-template-columns:8px minmax(0,1fr);gap:2px 10px;padding:8px 0;border-bottom:1px dashed var(--line)}
 .tl-c:last-child{border-bottom:0}
@@ -400,11 +400,11 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .tl-c.big span{color:var(--mute);font-size:12.5px;line-height:1.4;grid-column:2}
 .tl-m.hid{display:none}
 .tl-m:not(.open) .tl-c:nth-child(n+6){display:none}
-.tl-more{margin:6px 0 4px;align-self:flex-start;font:600 13px Inter,sans-serif;color:var(--acc);background:none;border:0;padding:4px 0;cursor:pointer}
+.tl-more{margin:6px 0 4px;align-self:flex-start;font:600 13px Inter,sans-serif;color:var(--acct);background:none;border:0;padding:4px 0;cursor:pointer}
 @media(max-width:640px){.tl-bar{flex-direction:column;align-items:stretch}.tl-f{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.tl-f button{flex:none}.tl-nav{display:none}.tl-track{grid-auto-columns:82%}}
 .dg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .dg div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
-.dg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acc);margin-bottom:6px}
+.dg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acct);margin-bottom:6px}
 .dg b{font:700 16px/1.3 "Plus Jakarta Sans",sans-serif}
 .dg span{color:var(--mute);font-size:14px;line-height:1.45}
 .fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
@@ -434,14 +434,40 @@ blockquote{border-radius:22px}
 @media(min-width:1600px){.w{max-width:1400px}nav{width:min(1120px,calc(100% - 24px))}.vis{height:320px}.card.feat .vis{height:360px}}
 /* acima de 1700px o site inteiro cresce junto com a tela (escala definida no script do head) */
 @media(min-width:1700px){body{zoom:var(--z,1)}.w{padding-inline:24px}}
+
+/* casos */
+.casos{padding-top:0}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,2.2vw,28px);display:flex;flex-direction:column}
+.case .kick{margin-bottom:10px}
+.case h3{font-size:22px;line-height:1.2}
+.case dl{margin:16px 0 auto;padding-bottom:12px}
+.case dt{font:700 13px Inter,sans-serif;margin-bottom:2px}
+.case dd{margin:0 0 12px;color:var(--mute);font-size:15px;line-height:1.55}
+.ba{border-top:1px solid var(--line);padding:14px 0 4px;font-size:14px}
+.ba>b{display:block;font-weight:600;margin-bottom:8px}
+.ba>div{display:grid;grid-template-columns:minmax(0,1fr) 62px 46px;gap:10px;align-items:center;margin-bottom:6px}
+.ba i{display:block;height:10px;width:var(--w);border-radius:5px;background:var(--mute);opacity:.45}
+.ba .now i{background:var(--acc);opacity:1}
+.ba span{font-weight:600;text-align:right}.ba .now span{color:var(--acct)}
+.ba small{color:var(--mute);font-size:12.5px}
+.cx{border-top:1px solid var(--line);padding-top:14px;margin:8px 0 0;color:var(--mute);font-size:15px}
+.cx strong{font:800 28px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acct);margin-right:6px}
+.r ul{margin:0;padding-left:18px;color:var(--mute)}.r li{margin-bottom:6px}
+.skip{position:fixed;left:12px;top:-60px;z-index:60;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px}.skip:focus{top:12px}
+.prod .cmore .btn{background:transparent;color:var(--on);border-color:#3a3a44}
+.cmore .btn[hidden]{display:none}
+@media(max-width:480px){.res .kg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kc.big{grid-column:span 2}.kc{padding:16px}.how{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.how li{padding:16px}}
+@media(max-width:340px){.res .kg,.how{grid-template-columns:1fr}.kc.big{grid-column:auto}}
 </style>
 <script>document.documentElement.classList.add('js');
 (function(){var r=document.documentElement;function z(){var w=window.innerWidth;r.style.setProperty('--z',w>=1700?Math.min(w*.86/1448,3).toFixed(3):'1')}z();addEventListener('resize',z)})()</script>
 </head>
 <body>
+<a class="skip" href="#sobre">Pular para o conteúdo</a>
 <nav aria-label="Principal">
   <a class="logo" href="#topo" aria-label="Início"><img src="foto-perfil.jpg" alt="Gabriel Cardoso"></a>
-  <div class="links" id="navlinks"><a href="#sobre">Sobre</a><a href="#resultados">Resultados</a><a href="#produtos">Produtos</a><a href="#ia">IA</a><a href="#trajetoria">Trajetória</a><a href="#cursos">Cursos</a><a href="#recomendacoes">Depoimentos</a><a href="curriculo.html">Currículo</a></div>
+  <div class="links" id="navlinks"><a href="#sobre">Sobre</a><a href="#casos">Casos</a><a href="#resultados">Resultados</a><a href="#produtos">Produtos</a><a href="#trajetoria">Trajetória</a><a href="#recomendacoes">Depoimentos</a><a href="#ia">IA</a><a href="#cursos">Cursos</a><a href="curriculo.html">Currículo</a></div>
   <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
   <a class="cta" href="#contato">Contato</a>
 </nav>
@@ -451,12 +477,12 @@ blockquote{border-radius:22px}
   <div class="b b-main">
     <div class="top"><div class="status"><i></i>Product Owner Pleno na Inovvati Tecnologia</div><p class="role">Product Owner · Produtos digitais · Agilidade · IA aplicada</p></div>
     <h1 class="name"><span class="w1">Gabriel</span> <span class="w2">Cardoso</span></h1>
-    <div class="bot"><p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran. Os canais digitais do órgão somam cerca de 25,8 milhões de serviços por ano.</p><div class="btns"><a class="btn p" href="#produtos">Ver produtos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabrielcardososr" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a><a href="https://wa.me/5567992014551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a></div></div></div>
+    <div class="bot"><p class="lead">Transformo necessidades de negócio em produtos digitais claros, priorizados e fáceis de usar. Hoje lidero os serviços digitais do Detran-MS, como o app e o portal Meu Detran. Os canais digitais do órgão somam cerca de 25,8 milhões de serviços por ano.</p><div class="btns"><a class="btn p" href="#casos">Ver casos</a><a class="btn" href="curriculo.html">Ver currículo <span aria-hidden="true">↗</span></a><div class="soc"><a href="https://www.linkedin.com/in/gabrielcardososr" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/gabrielcardososr" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a><a href="https://wa.me/5567992014551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a></div></div></div>
   </div>
-  <div class="b b-stat dark"><strong>11</strong><span>produtos digitais no portfólio</span></div>
-  <div class="b b-stat"><strong id="ncourses"></strong><span>cursos e certificações</span></div>
-  <div class="b b-stat"><strong id="yrs">9</strong><span>anos trabalhando com tecnologia</span></div>
-  <div class="b b-stat"><strong>3 MBAs</strong><span>2 concluídos e 1 em andamento</span></div>
+  <div class="b b-stat dark"><strong>+90%</strong><span>acessos por mês no 1º ano do novo App Meu Detran</span></div>
+  <div class="b b-stat"><strong>+58%</strong><span>visitas por mês no 1º ano do novo Portal</span></div>
+  <div class="b b-stat"><strong>9x</strong><span>mais cadastros por mês com o novo Portal e o gov.br</span></div>
+  <div class="b b-stat"><strong id="yrs">9</strong><span>anos em tecnologia, 6 deles como Product Owner</span></div>
 </div></header>
 
 <div class="marq" aria-hidden="true"><div class="row" id="marq"></div></div>
@@ -480,6 +506,11 @@ blockquote{border-radius:22px}
   </div>
 </div></section>
 
+<section id="casos" class="casos"><div class="w">
+  <div class="head"><div><div class="kick">Casos</div><h2>Do problema ao resultado</h2></div><p>Três trabalhos no Detran-MS, com o contexto, o que foi feito e o que mudou nos números.</p></div>
+  <div class="cg"><article class="case"><div class="kick">Portal Meu Detran 2.0</div><h3>Migrar o portal legado e ampliar o uso</h3><dl><dt>Contexto</dt><dd>Os serviços digitais do Detran-MS estavam em um portal legado, com média de 451 mil visitas por mês.</dd><dt>O que fiz</dt><dd>Conduzi o roadmap e a migração dos serviços para o novo portal, lançado em abr. 2025, com cadastro pelo gov.br e integração com vários sistemas. Depois vieram a Guia Flex e a 1ª Habilitação digital.</dd></dl><div class="ba"><b>Visitas por mês</b><div><i style="--w:63%"></i><span>451 mil</span><small>antes</small></div><div class="now"><i style="--w:100%"></i><span>714 mil</span><small>1º ano</small></div></div><div class="ba"><b>Cadastros por mês</b><div><i style="--w:11%"></i><span>5,5 mil</span><small>antes</small></div><div class="now"><i style="--w:100%"></i><span>51 mil</span><small>depois</small></div></div></article><article class="case"><div class="kick">App Meu Detran</div><h3>Relançar o app para o cidadão resolver pelo celular</h3><dl><dt>Contexto</dt><dd>O app anterior tinha média de 142 mil acessos por mês.</dd><dt>O que fiz</dt><dd>Conduzi backlog, releases e integrações com APIs governamentais do novo app, lançado em set. 2025. Em 2026 entraram pagamento com cartão, biometria facial e avisos de vencimento.</dd></dl><div class="ba"><b>Acessos por mês</b><div><i style="--w:53%"></i><span>142 mil</span><small>antes</small></div><div class="now"><i style="--w:100%"></i><span>269 mil</span><small>1º ano</small></div></div><p class="cx"><strong>+66%</strong> de downloads por mês no 1º ano</p></article><article class="case"><div class="kick">Dados para a presidência</div><h3>Automatizar o relatório executivo anual</h3><dl><dt>Contexto</dt><dd>O relatório para a presidência do Detran-MS depende de mais de 26 milhões de registros, em 2 bancos MySQL.</dd><dt>O que fiz</dt><dd>Automatizei a extração e a análise em Python e Power BI.</dd></dl><p class="cx"><strong>~20 min</strong> de consulta para gerar o relatório anual</p></article></div>
+</div></section>
+
 <section id="resultados" class="res"><div class="w">
   <div class="head"><div><div class="kick">Resultados</div><h2>Impacto dos serviços digitais do Detran-MS</h2></div><p>Resultados dos produtos conduzidos pelo time em que sou Product Owner. Números desde nov. 2024, quando assumi o time, comparando antes e depois do novo Portal (abr. 2025) e do novo App (set. 2025). Dados até 11 de dezembro de 2026.</p></div>
   <div class="kg"><div class="kc big"><strong>25,8 mi</strong><b>serviços digitais por ano</b><span>Cerca de 75 mil por dia, somando Portal, App (Android e iOS) e Totem (este, de outro time).</span></div><div class="kc "><strong>5,5 mi</strong><b>acessos ao app desde nov. 2024</b><span>No 1º ano do novo app, a média mensal subiu 90%: de 142 mil para 269 mil acessos.</span></div><div class="kc "><strong>740 mil</strong><b>downloads do app desde nov. 2024</b><span>Média mensal 66% maior no 1º ano do novo app.</span></div><div class="kc "><strong>16,1 mi</strong><b>visitas ao Portal desde nov. 2024</b><span>Média mensal 58% maior no 1º ano do novo portal: de 451 mil para 714 mil.</span></div><div class="kc "><strong>+1 mi</strong><b>cadastros desde nov. 2024</b><span>Com o novo portal e o cadastro pelo gov.br, a média passou de 5,5 mil para 51 mil por mês (9x).</span></div><div class="kc "><strong>16</strong><b>serviços digitais monitorados</b><span>Em Veículos, Habilitação e Infrações, acompanhados no Power BI.</span></div><div class="kc "><strong>390 mil</strong><b>usos da Guia Flex</b><span>Emissão de guia para débitos de veículos, desde o lançamento em 2026.</span></div></div>
@@ -491,15 +522,8 @@ blockquote{border-radius:22px}
     <div class="tl-bar"><div class="tl-f" role="group" aria-label="Filtrar entregas por frente"></div><div class="tl-nav"><button type="button" class="tl-prev" aria-label="Voltar">&#8592;</button><button type="button" class="tl-next" aria-label="Avançar">&#8594;</button></div></div>
     <div class="tl-track" tabindex="0" aria-label="Linha do tempo das entregas"></div>
   </div>
-  <h3 class="sub-t">Sistemas internos da Inovvati em 2026</h3>
-  <div class="fr"><div><strong>60</strong><b>Site Inovvati</b><span>Novo site estruturado, aba Portal do Titular, Política de Sanções e Conformidade e Relatório de Igualdade Salarial.</span></div><div><strong>7</strong><b>Carreiras</b><span>Histórico e lastro de candidaturas no PDF do candidato, protótipo do perfil administrativo e melhorias na inscrição em vagas.</span></div><div><strong>2</strong><b>Portal do Colaborador</b><span>Informes de rendimento na área do colaborador e atualização da plataforma.</span></div></div>
-  <p class="src">Lançamentos de 2025 e entregas do time PMD (Portal, App, back-end do Totem, Agente Digital e Painel ADM) e dos sistemas da Inovvati (Site, Carreiras e Área do Colaborador), registradas no Azure DevOps de janeiro a 16 de dezembro de 2026. Nos cards dos sistemas da Inovvati, os números são de histórias concluídas.</p>
-</div></section>
-
-<section id="ia" class="ia"><div class="w">
-  <div class="head"><div><div class="kick">IA aplicada</div><h2>IA no meu dia a dia de produto</h2></div><p>Uso IA generativa para ganhar velocidade e qualidade: crio agentes e automações que apoiam as análises do time.</p></div>
-  <div class="aig"><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h3>Análise de requisitos</h3><p>Agentes de IA que analisam requisitos e me ajudam a refinar demandas antes de chegarem ao time.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Análise de dados</h3><p>Agentes que exploram dados e indicadores para apoiar decisões de produto com mais rapidez.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></span><h3>Análise de código</h3><p>Agentes que leem o código para entender regras de negócio e impactos de mudanças junto com a engenharia.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><h3>Automações com IA</h3><p>Automações que eliminam tarefas repetitivas do dia a dia de produto, combinando IA e Power Automate.</p></div></div>
-  <div class="ait"><span>Ferramentas</span><b>Claude</b><b>ChatGPT</b><b>Copilot</b><b>Google Gemini</b><b>NotebookLM</b><b>Power Automate</b></div>
+  <p class="src"><b>Sistemas internos da Inovvati em 2026:</b> 60 histórias concluídas no site institucional, 7 no Carreiras e 2 no Portal do Colaborador.</p>
+  <p class="src">Lançamentos de 2025 e entregas do time PMD (Portal, App, back-end do Totem, Agente Digital e Painel ADM) e dos sistemas da Inovvati (Site, Carreiras e Área do Colaborador), registradas no Azure DevOps de janeiro a 16 de dezembro de 2026.</p>
 </div></section>
 
 <section id="produtos" class="prod"><div class="w">
@@ -509,6 +533,7 @@ blockquote{border-radius:22px}
   </div>
   <div class="tabs" role="group" aria-label="Filtrar por cliente" id="tabs"></div>
   <div class="grid" id="proj"></div>
+  <div class="cmore"><button type="button" class="btn" id="pmore" aria-controls="proj" hidden></button></div>
 </div></section>
 
 <section id="trajetoria"><div class="w">
@@ -516,8 +541,21 @@ blockquote{border-radius:22px}
   <div class="rows" id="exp"></div>
 </div></section>
 
+<section id="recomendacoes" style="padding-top:0"><div class="w">
+  <div class="head"><div><div class="kick">Recomendações</div><h2>11 recomendações de quem trabalhou comigo</h2></div></div>
+  <div class="car"><div class="quotes" id="quotes" tabindex="0" aria-label="Recomendações"></div>
+  <div class="ctl"><button type="button" id="prev" aria-label="Anterior">←</button><span id="pos"></span><button type="button" id="next" aria-label="Próxima">→</button></div></div>
+  <p class="note">As 11 recomendações recebidas no LinkedIn, com o texto original.</p>
+</div></section>
+
+<section id="ia" class="ia"><div class="w">
+  <div class="head"><div><div class="kick">IA aplicada</div><h2>IA no meu dia a dia de produto</h2></div><p>Uso IA generativa para ganhar velocidade e qualidade: crio agentes e automações que apoiam as análises do time.</p></div>
+  <div class="aig"><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h3>Análise de requisitos</h3><p>Agentes de IA que analisam requisitos e me ajudam a refinar demandas antes de chegarem ao time.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Análise de dados</h3><p>Agentes que exploram dados e indicadores para apoiar decisões de produto com mais rapidez.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></span><h3>Análise de código</h3><p>Agentes que leem o código para entender regras de negócio e impactos de mudanças junto com a engenharia.</p></div><div class="aic"><span class="aib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><h3>Automações com IA</h3><p>Automações que eliminam tarefas repetitivas do dia a dia de produto, combinando IA e Power Automate.</p></div></div>
+  <div class="ait"><span>Ferramentas</span><b>Claude</b><b>ChatGPT</b><b>Copilot</b><b>Google Gemini</b><b>NotebookLM</b><b>Power Automate</b></div>
+</div></section>
+
 <section id="cursos" style="padding-top:0"><div class="w">
-  <div class="head"><div><div class="kick">Formação</div><h2>Cursos e certificações</h2></div><p>Formação acadêmica e todos os cursos do meu LinkedIn, organizados por área.</p></div>
+  <div class="head"><div><div class="kick">Formação</div><h2><span id="ncourses">94</span> cursos e certificações</h2></div><p>Formação acadêmica e todos os cursos do meu LinkedIn, organizados por área.</p></div>
   <div class="panel acad"><h3 class="ih"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Formação acadêmica</h3><ul class="list" id="acad"></ul></div>
   <h3 class="sub-t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg>Certificações em destaque</h3>
   <div class="cert">
@@ -532,13 +570,6 @@ blockquote{border-radius:22px}
   <div class="tabs ctabs" role="group" aria-label="Filtrar cursos por área" id="ctabs"></div>
   <ul class="clist" id="clist"></ul>
   <div class="cmore"><button type="button" class="btn" id="cmore" aria-controls="clist" aria-expanded="false"></button></div>
-</div></section>
-
-<section id="recomendacoes" style="padding-top:0"><div class="w">
-  <div class="head"><div><div class="kick">Recomendações</div><h2>11 recomendações de quem trabalhou comigo</h2></div></div>
-  <div class="car"><div class="quotes" id="quotes" tabindex="0" aria-label="Recomendações"></div>
-  <div class="ctl"><button type="button" id="prev" aria-label="Anterior">←</button><span id="pos"></span><button type="button" id="next" aria-label="Próxima">→</button></div></div>
-  <p class="note">As 11 recomendações recebidas no LinkedIn, com o texto original.</p>
 </div></section>
 
 <section id="habilidades" style="padding-top:0"><div class="w">
@@ -606,9 +637,9 @@ const D = {
     {g: 'Agro2Business', t: 'AgroVagas', r: ['Candidatos e empresas'], web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
   ],
   exp: [
-    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate), valido protótipos no Figma e crio agentes de IA para análise de requisitos, de dados e de código. Em 2026, o time colocou 48 entregas em produção e concluiu 698 histórias, 78% a mais no 2º semestre, com 14 entregas de segurança e 266 suportes atendidos. Também produzo os relatórios executivos anuais para a presidência do Detran-MS, analisando mais de 26 milhões de registros em 2 bancos MySQL, com automação em Python e Power BI que reduziu a geração do relatório a uma consulta de cerca de 20 minutos.'},
-    {when: 'nov. 2023 a mai. 2025', t: 'Product Owner Pleno', org: 'Marketplace Agro2Business.com · Remoto', d: 'Promovido a Pleno: além do time técnico, passei a gerir o time comercial com métodos ágeis e growth hacking, analisei dados com Power BI e Google Analytics, apoiei decisões de produto e de negócio, captação de investimentos e relatórios ao CEO e investidores, e selecionei e supervisionei estagiários.'},
-    {when: 'dez. 2020 a nov. 2023', t: 'Product Owner Júnior', org: 'Marketplace Agro2Business.com · Remoto', d: 'Comecei como PO liderando produtos digitais: backlog e cerimônias com Scrum e Kanban (ZenHub, GitLab, Trello, Space), melhoria contínua com feedback de usuários, SEO e mídia paga. Também atuei no desenvolvimento full stack com Ruby on Rails e JavaScript, Docker, Git, testes com BDD e RSpec e integrações com gateways de pagamento.'},
+    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: ['Lidero, como PO, o time do Portal e do App Meu Detran e dos apps Agente Digital MS e Vistoria, com as integrações com APIs e bases de dados.', 'Priorizo backlog e roadmap no Azure DevOps, conduzo as cerimônias, valido protótipos no Figma e acompanho métricas no Power BI.', 'Em 2026, o time colocou 48 entregas em produção e concluiu 698 histórias, 78% a mais no 2º semestre.', 'Produzo os relatórios executivos anuais para a presidência do Detran-MS e automatizei a geração em Python e Power BI.', 'Crio agentes de IA para análise de requisitos, de dados e de código e automatizo processos com Bizagi e Power Automate.']},
+    {when: 'nov. 2023 a mai. 2025', t: 'Product Owner Pleno', org: 'Marketplace Agro2Business.com · Remoto', d: ['Promovido a Pleno, passei a gerir também o time comercial, com métodos ágeis e growth hacking.', 'Apoiei a captação de investimentos e preparei relatórios para o CEO e os investidores.', 'Orientei decisões com Power BI e Google Analytics e supervisionei estagiários.']},
+    {when: 'dez. 2020 a nov. 2023', t: 'Product Owner Júnior', org: 'Marketplace Agro2Business.com · Remoto', d: ['Liderei marketplace, leilão reverso, portal de notícias e plataforma de vagas, com Scrum e Kanban.', 'Evoluí os produtos com feedback de usuários, SEO e mídia paga.', 'Atuei no desenvolvimento full stack com Ruby on Rails, JavaScript e Docker, testes com BDD e RSpec e gateways de pagamento.']},
     {when: 'out. 2020 a fev. 2021', t: 'Analista de Sistemas (estágio)', org: 'Alvorada Produtos Agropecuários', d: 'Monitoramento de servidores Windows Server, permissões de usuários, suporte remoto, VPNs, documentação de processos e automações internas.'},
     {when: 'fev. 2019 a jan. 2020', t: 'Analista de Sistemas', org: 'Exército Brasileiro · 20º Regimento de Cavalaria Blindado', d: 'Central de Processamento de Dados: manutenção de computadores, cabeamento estruturado, administração de servidores Linux e suporte técnico.'},
     {when: 'ago. 2017 a fev. 2019', t: 'Analista Técnico de TI', org: 'Autônomo', d: 'Suporte técnico, infraestrutura de rede, servidores Windows e Linux, scripts de automação e bancos de dados para pequenas empresas.'}
@@ -696,7 +727,8 @@ const ini = n => n.split(' ').filter(Boolean).map(w => w[0]).filter((_, i, a) =>
 
 const m = D.marq.map(x => `<span>${esc(x)}</span>`).join('');
 $('marq').innerHTML = m + m;
-const SK = 7;
+const small = matchMedia('(max-width:720px)').matches;
+const SK = small ? 4 : 7;
 $('skills').innerHTML = D.skills.map(([g, l], i) => `<div class="sg panel"><h4>${esc(g)}</h4><div class="chips" id="sk${i}">${l.slice(0, SK).map(x => `<span>${esc(x)}</span>`).join('')}${l.length > SK ? `<button type="button" class="more-sk" data-i="${i}" aria-expanded="false">+${l.length - SK} mais</button>` : ''}</div></div>`).join('');
 $('skills').addEventListener('click', e => { const b = e.target.closest('.more-sk'); if (!b) return; const l = D.skills[b.dataset.i][1]; b.insertAdjacentHTML('beforebegin', l.slice(SK).map(x => `<span>${esc(x)}</span>`).join('')); b.remove(); });
 
@@ -717,22 +749,26 @@ const vis = p => {
   return '<div class="mb"><div><i></i><i class="k"></i><i></i><i></i></div></div>';
 };
 const groups = ['Todos', ...new Set(D.proj.map(p => p.g))];
-let cur = 'Todos';
+let cur = 'Todos', pall = !small;
+const PLIM = 4;
 const draw = () => {
   $('tabs').innerHTML = groups.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${g === cur}">${ic(GI[g])}${esc(g)}</button>`).join('');
-  $('proj').innerHTML = D.proj.filter(p => cur === 'Todos' || p.g === cur).map(p =>
+  const pl = D.proj.filter(p => cur === 'Todos' || p.g === cur), cutP = !pall && pl.length > PLIM;
+  $('pmore').hidden = !cutP; $('pmore').textContent = `Ver mais ${pl.length - PLIM} produtos ↓`;
+  $('proj').innerHTML = (cutP ? pl.slice(0, PLIM) : pl).map(p =>
     `<article class="card${p.feat && cur === 'Todos' ? ' feat' : ''}"><div class="vis" style="background:${esc(p.bg)};--c:${esc(p.c)}">${vis(p)}</div>
      <div class="body"><div class="meta"><b>${esc(p.g)}</b><span>${esc(p.when)}</span></div><div class="ttl"><span class="badge" style="--c:${esc(p.c)}">${ic(PI[p.t])}</span><h3>${esc(p.t)}</h3></div><p>${esc(p.d)}</p>${p.k ? `<div class="kpi">${esc(p.k)}</div>` : ''}${p.r ? `<div class="roles" aria-label="Meu papel">${p.r.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}</div></article>`).join('');
 };
 $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cur = b.dataset.g; draw(); } });
+$('pmore').addEventListener('click', () => { pall = true; draw(); const c = $('proj').children[PLIM]; if (c) c.querySelector('button').focus({preventScroll: true}); });
 draw();
 
-$('exp').innerHTML = D.exp.map(e => `<div class="r"><div class="when">${esc(e.when)}</div><div><h3>${esc(e.t)}</h3><div class="org">${esc(e.org)}</div></div><p>${esc(e.d)}</p></div>`).join('');
+$('exp').innerHTML = D.exp.map(e => `<div class="r"><div class="when">${esc(e.when)}</div><div><h3>${esc(e.t)}</h3><div class="org">${esc(e.org)}</div></div>${Array.isArray(e.d) ? `<ul>${e.d.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(e.d)}</p>`}</div>`).join('');
 $('acad').innerHTML = D.acad.map(([t, o, w]) => `<li><div><b>${esc(t)}</b><em>${esc(o)}</em></div><small>${esc(w)}</small></li>`).join('');
 const allC = D.courses.flatMap(([g, l]) => l.map(c => [...c, g])).sort((a, b) => parseInt(b[2]) - parseInt(a[2]));
 $('ncourses').textContent = allC.length;
 let cc = 'Todas', cexp = false;
-const LIM = 9;
+const LIM = small ? 5 : 9;
 const drawC = () => {
   const gs = [['Todas', allC.length], ...D.courses.map(([g, l]) => [g, l.length])];
   $('ctabs').innerHTML = gs.map(([g, n]) => `<button type="button" data-g="${esc(g)}" aria-pressed="${g === cc}">${ic(CI[g])}${esc(g)} · ${n}</button>`).join('');
@@ -802,7 +838,7 @@ ext();
   addEventListener('scroll', onS, {passive: true}); onS(); }
 $('proj').addEventListener('pointermove', e => { const c = e.target.closest('.card'); if (!c) return; const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-  const els = document.querySelectorAll('section .head, .about > *, .how li, #proj .card, .rows .r, .aic, .kc, .lc, .gg div, .panel, .cert div, .clist li, .sg, .car, .repo, .cbox, .b-stat');
+  const els = document.querySelectorAll('section .head, .about > *, .how li, #proj .card, .rows .r, .aic, .case, .kc, .lc, .gg div, .panel, .cert div, .clist li, .sg, .car, .repo, .cbox, .b-stat');
   const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {rootMargin: '0px 0px -8% 0px'});
   els.forEach(el => { const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0; el.style.transitionDelay = (sib % 4) * 70 + 'ms'; el.classList.add('rv'); io.observe(el); });
   const cnt = el => { const t = el.textContent, m = t.match(/^(\d+)(.*)$/); if (!m) return; const n = +m[1], suf = m[2]; let st = null; const f = ts => { st ??= ts; const k = Math.min(1, (ts - st) / 1100); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))) + suf; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
