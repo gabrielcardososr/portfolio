@@ -349,7 +349,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .kc.big{grid-row:span 2;background:linear-gradient(150deg,var(--acc),#6d4cf5);color:#fff;border:0;justify-content:flex-end}
 .kc.big strong{color:#fff;font-size:clamp(44px,4.6vw,64px);white-space:nowrap}
 .kc.big b{font-size:20px}.kc.big span{color:#dfe5ff;font-size:15px}
-.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
 .lc{background:var(--dark);color:var(--on);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
 .lc small{color:#8fa2ff;font-weight:600;font-size:13px}
 .lc b{font:700 18px "Plus Jakarta Sans",sans-serif}
@@ -360,13 +360,45 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
 .kpi{margin-top:4px;font-size:13.5px;font-weight:600;color:#8fe3b0;display:flex;align-items:center;gap:8px}
 .kpi::before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e;flex:none}
 
-.res .kg{grid-template-columns:repeat(4,minmax(0,1fr))}
-.res .kc.big{grid-row:span 2}
 .gg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .gg div{background:var(--acc2);border-radius:22px;padding:20px 22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .gg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acc)}
 .gg span{font-weight:600}
 @media(max-width:760px){.gg{grid-template-columns:1fr}}
+/* entregas do time */
+.dg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dg div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:4px}
+.dg strong{font:800 clamp(28px,3vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--acc);margin-bottom:6px}
+.dg b{font:700 16px/1.3 "Plus Jakarta Sans",sans-serif}
+.dg span{color:var(--mute);font-size:14px;line-height:1.45}
+.fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.fr div{background:var(--dark);color:var(--on);border-radius:22px;padding:20px 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;align-content:start}
+.fr strong{grid-row:span 2;font:800 clamp(30px,3vw,40px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:#8fa2ff;min-width:1.4em}
+.fr b{font:700 17px/1.3 "Plus Jakarta Sans",sans-serif}
+.fr span{color:#a0a3ab;font-size:14px;line-height:1.45}
+.src{font-size:13.5px;color:var(--mute);margin:12px 0 0}
+@media(max-width:980px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.fr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fr{grid-template-columns:1fr}}
+@media(max-width:380px){.dg{grid-template-columns:1fr}}
+
+/* responsividade: celular */
+@media(max-width:480px){
+.b-stat{padding:18px}
+.b-stat strong{font-size:34px}
+.b-stat span{font-size:14px;line-height:1.4;display:block}
+.kc.big strong{font-size:48px}
+.gg div{padding:16px 18px}
+.head{margin-bottom:22px}
+.card .body{padding:18px 18px 22px}
+.vis,.card.feat .vis{height:260px}
+blockquote{border-radius:22px}
+.cbox{border-radius:28px}
+}
+/* responsividade: telas grandes */
+@media(min-width:1600px){.w{max-width:1400px}nav{width:min(1120px,calc(100% - 24px))}.vis{height:320px}.card.feat .vis{height:360px}}
+@media(min-width:1900px){body{zoom:1.12}}
+@media(min-width:2300px){body{zoom:1.3}}
+@media(min-width:3000px){body{zoom:1.6}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -419,6 +451,10 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}foote
   <div class="gg"><div><strong>104 mil</strong><span>renovações de CNH</span></div><div><strong>877 mil</strong><span>CRLVs emitidos</span></div><div><strong>1,2 mi</strong><span>guias de débito online</span></div></div>
   <h3 class="sub-t">Lançamentos de 2026</h3>
   <div class="lg"><div class="lc"><small>mar. 2026</small><b>Guia Flex</b><span>390 mil usos desde o lançamento.</span></div><div class="lc"><small>abr. 2026</small><b>1ª Habilitação digital</b><span>2,8 mil processos desde o lançamento.</span></div><div class="lc"><small>ago. 2026</small><b>Novo parque de totens</b><span>Substituição de todos os totens: 35 novos em pelo menos 5 cidades de MS e 30 mil serviços em 4 meses.</span></div></div>
+  <h3 class="sub-t">Entregas do time em 2026</h3>
+  <div class="dg"><div><strong>48</strong><b>entregas em produção</b><span>Funcionalidades publicadas para o cidadão e para o Detran, 9 só em outubro.</span></div><div><strong>698</strong><b>histórias concluídas</b><span>432 de projeto e 266 de suporte, média de 58 por mês em 24 sprints.</span></div><div><strong>+78%</strong><b>de histórias no 2º semestre</b><span>De 251 para 447 histórias, com recorde em outubro: 112.</span></div><div><strong>266</strong><b>suportes atendidos</b><span>97% dos abertos no ano já resolvidos, com média de 0,9 h por suporte.</span></div></div>
+  <div class="fr"><div><strong>14</strong><b>Segurança</b><span>Gov.br obrigatório, Captcha, limite de sessões e bloqueio de usuários suspeitos.</span></div><div><strong>10</strong><b>Habilitação</b><span>1ª Habilitação em 2 fases no Portal e no App, CNH impressa e rastreamento de CNH.</span></div><div><strong>9</strong><b>Plataforma e comunicação</b><span>Modo de manutenção, monitoramento dos serviços, Painel ADM e notificações.</span></div><div><strong>6</strong><b>Pagamentos e veículos</b><span>Pagamento com cartão no Portal e no App, Guia Flex 2.0 e Certidão de Propriedade.</span></div><div><strong>5</strong><b>Agente Digital</b><span>Login com Gov.br, biometria facial, OCR de placa e guia de débitos.</span></div><div><strong>4</strong><b>Totem</b><span>Novos serviços de veículos, habilitação e infrações, com pagamento com cartão.</span></div></div>
+  <p class="src">Entregas do time PMD (Portal, App, Totem, Agente Digital e Painel ADM), registradas no Azure DevOps de janeiro a 16 de dezembro de 2026.</p>
 </div></section>
 
 <section id="ia" class="ia"><div class="w">
@@ -519,19 +555,19 @@ const D = {
   ],
   proj: [
     {g: 'Detran-MS', t: 'Aplicativo Meu Detran', k: '5,2 mi acessos e 700 mil downloads em 2 anos · +90% de acessos em 2026', r: ['Backlog e releases', 'Integrações com APIs', 'Funcionalidades'], imgs: ['meudetran-1','meudetran-2','meudetran-3','meudetran-4'], when: 'nov. 2024 a hoje', v: 'phone', c: '#3b5bfd', bg: '#0d3b24', d: 'Concepção e evolução do app que leva os serviços do Detran-MS ao celular do cidadão: funcionalidades, backlog, releases e integração com APIs governamentais.'},
-    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', k: '15,2 mi visitas em 2 anos', r: ['Migração do legado', 'Roadmap', 'Integrações'], web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
-    {g: 'Detran-MS', t: 'Agente Digital MS', r: ['Ideação com a Fiscalização', 'Requisitos', 'Backlog'], imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
+    {g: 'Detran-MS', t: 'Portal Meu Detran 2.0', k: '15,2 mi visitas em 2 anos · 126 histórias entregues em 2026', r: ['Migração do legado', 'Roadmap', 'Integrações'], web: 'portal-web', imgs: ['portal-web','portal-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#3b5bfd', bg: '#14244a', d: 'Novo portal de serviços digitais, com migração do portal legado, roadmap e integração com vários sistemas.'},
+    {g: 'Detran-MS', t: 'Agente Digital MS', k: '5 entregas em 2026: Gov.br, biometria facial e OCR de placa', r: ['Ideação com a Fiscalização', 'Requisitos', 'Backlog'], imgs: ['agente-2','agente-1','agente-3'], when: 'nov. 2024 a hoje', v: 'phone', c: '#ff5b36', bg: '#3b330b', d: 'Idealizei, com a Diretoria de Fiscalização, o app que moderniza a fiscalização de trânsito no estado.'},
     {g: 'Detran-MS', t: 'Vistoria Veicular', r: ['Fluxos', 'Requisitos', 'Alinhamento com o negócio'], imgs: ['vistoria-1','vistoria-2'], when: 'nov. 2024 a hoje', v: 'phone', c: '#22c55e', bg: '#0c2f2b', d: 'App que digitaliza a vistoria de veículos, com fluxos e requisitos alinhados às áreas de negócio.'},
     {g: 'Detran-MS', t: 'Totem de Autoatendimento', k: 'Parque renovado em 2026: 35 totens e 30 mil serviços em 4 meses', r: ['Sustentação', 'Integrações'], imgs: ['totem-1','totem-3','totem-2'], photo: 1, when: 'nov. 2024 a hoje', v: 'kiosk', c: '#3b5bfd', bg: '#1d1d26', d: 'Sustentação do totem antigo e substituição de todo o parque em agosto de 2026, com integrações com a base do Detran.'},
     {g: 'Inovvati', t: 'Portal Carreiras', r: ['Requisitos', 'Experiência de candidatos e RH'], web: 'carreiras-web', imgs: ['carreiras-web','carreiras-1'], when: 'nov. 2024 a hoje', v: 'web', c: '#a855f7', bg: '#241536', d: 'Plataforma de vagas e candidaturas, pensada para candidatos e recrutadores, com RH e tecnologia.'},
-    {g: 'Inovvati', t: 'Site institucional', r: ['Reformulação', 'Comunicação das soluções'], web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
+    {g: 'Inovvati', t: 'Site institucional', k: '60 histórias entregues em 2026', r: ['Reformulação', 'Comunicação das soluções'], web: 'site-web', imgs: ['site-web'], when: 'nov. 2024 a hoje', v: 'web', c: '#0ea5e9', bg: '#0c2533', d: 'Reformulação do site da empresa para comunicar melhor as soluções e fortalecer a presença digital.'},
     {g: 'Agro2Business', t: 'Marketplace Agro2Business', r: ['Pagamentos e logística', 'Escala da operação', 'Growth'], web: 'marketplace-web', imgs: ['marketplace-web','marketplace-1','marketplace-2'], when: 'dez. 2020 a mai. 2025', v: 'web', c: '#84cc16', bg: '#1c2a0c', feat: 1, d: 'Marketplace que conecta compradores a produtores, cooperativas e fornecedores, com integrações de pagamento e logística e processos para escalar a operação.'},
     {g: 'Agro2Business', t: 'Leilão Reverso', r: ['Regras de negócio', 'Funcionalidades', 'Fluxos'], web: 'leilao-web', imgs: ['leilao-web','leilao-1'], when: 'dez. 2020 a abr. 2025', v: 'web', c: '#f59e0b', bg: '#2e220a', d: 'Modelo de negociação competitiva entre compradores e fornecedores: regras, funcionalidades e fluxos.'},
     {g: 'Agro2Business', t: 'AgroNews', r: ['Categorias de conteúdo', 'Experiência do leitor'], web: 'agronews-web', imgs: ['agronews-web','agronews-1'], when: 'dez. 2020 a mar. 2025', v: 'web', c: '#84cc16', bg: '#1a2410', d: 'Portal de notícias do agronegócio, das categorias de conteúdo à experiência do leitor.'},
     {g: 'Agro2Business', t: 'AgroVagas', r: ['Candidatos e empresas'], web: 'agrovagas-web', imgs: ['agrovagas-web','agrovagas-1'], when: 'dez. 2020 a mar. 2025', v: 'phone', c: '#14b8a6', bg: '#0c2a27', d: 'Plataforma de vagas do setor agro que conecta candidatos e empresas.'}
   ],
   exp: [
-    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate), valido protótipos no Figma e crio agentes de IA para análise de requisitos, de dados e de código. Também produzo os relatórios executivos anuais para a presidência do Detran-MS, analisando mais de 26 milhões de registros em 2 bancos MySQL, com automação em Python e Power BI que reduziu a geração do relatório a uma consulta de cerca de 20 minutos.'},
+    {when: 'nov. 2024 a hoje', t: 'Product Owner Pleno', org: 'Inovvati Tecnologia · Campo Grande, MS', d: 'PO do time que centraliza os serviços do Portal e do App Meu Detran MS e dos apps internos Agente Digital MS e Vistoria. Conduzo o time ágil (Daily, Planning, Refinamentos), priorizo o backlog no Azure DevOps, garanto as integrações com APIs e bases de dados, acompanho métricas no Power BI, documento e automatizo processos (Bizagi, Power Automate), valido protótipos no Figma e crio agentes de IA para análise de requisitos, de dados e de código. Em 2026, o time colocou 48 entregas em produção e concluiu 698 histórias, 78% a mais no 2º semestre, com 14 entregas de segurança e 266 suportes atendidos. Também produzo os relatórios executivos anuais para a presidência do Detran-MS, analisando mais de 26 milhões de registros em 2 bancos MySQL, com automação em Python e Power BI que reduziu a geração do relatório a uma consulta de cerca de 20 minutos.'},
     {when: 'nov. 2023 a mai. 2025', t: 'Product Owner Pleno', org: 'Marketplace Agro2Business.com · Remoto', d: 'Promovido a Pleno: além do time técnico, passei a gerir o time comercial com métodos ágeis e growth hacking, analisei dados com Power BI e Google Analytics, apoiei decisões de produto e de negócio, captação de investimentos e relatórios ao CEO e investidores, e selecionei e supervisionei estagiários.'},
     {when: 'dez. 2020 a nov. 2023', t: 'Product Owner Júnior', org: 'Marketplace Agro2Business.com · Remoto', d: 'Comecei como PO liderando produtos digitais: backlog e cerimônias com Scrum e Kanban (ZenHub, GitLab, Trello, Space), melhoria contínua com feedback de usuários, SEO e mídia paga. Também atuei no desenvolvimento full stack com Ruby on Rails e JavaScript, Docker, Git, testes com BDD e RSpec e integrações com gateways de pagamento.'},
     {when: 'out. 2020 a fev. 2021', t: 'Analista de Sistemas (estágio)', org: 'Alvorada Produtos Agropecuários', d: 'Monitoramento de servidores Windows Server, permissões de usuários, suporte remoto, VPNs, documentação de processos e automações internas.'},
